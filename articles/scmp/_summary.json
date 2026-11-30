@@ -1,21 +1,6 @@
 {
-  "ts": "2026-11-30 14:44:33",
+  "ts": "2026-11-30 20:00:15",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376330/abby-choi-murder-trial-defence-urges-jury-not-let-public-opinion-sway-verdict",
-      "title": "Abby Choi murder trial: defence urges jury not to let public opinion sway verdict",
-      "word_count": 1010,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/economics/article/3376323/why-philippines-betting-chinese-wind-power-amid-security-concerns",
-      "title": "Why the Philippines is betting on Chinese wind power amid security concerns",
-      "word_count": 1156,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
