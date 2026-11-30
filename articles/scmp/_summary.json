@@ -1,6 +1,14 @@
 {
-  "ts": "2026-11-30 20:00:15",
+  "ts": "2026-11-30 22:57:44",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+      "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
+      "word_count": 1398,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
