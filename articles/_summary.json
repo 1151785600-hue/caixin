@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-01 05:15:40",
+  "ts": "2026-12-01 13:59:47",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-01/nearly-4-in-5-in-china-say-retirement-income-falls-short-of-target-survey-shows-102510486.html",
+      "title": "Nearly 4 in 5 in China Say Retirement Income Falls Short of Target, Survey Shows",
+      "word_count": 446
+    }
+  ]
 }
