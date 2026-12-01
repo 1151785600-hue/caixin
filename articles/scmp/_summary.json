@@ -1,13 +1,286 @@
 {
-  "ts": "2026-11-30 22:57:44",
+  "ts": "2026-12-01 03:41:59",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 40,
   "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376351/trump-administration-warns-china-could-punish-firms-complying-us-laws",
+      "title": "Trump administration warns China could punish firms for complying with US laws",
+      "word_count": 1046,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3375985/daily-health-check-home-smart-floss-device-detects-early-signs-serious-disease",
+      "title": "Daily health check-up at home: smart floss device detects early signs of serious disease",
+      "word_count": 1003,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/culture/article/3375255/silver-screen-instagram-lynn-hsieh-shines-70",
+      "title": "From the silver screen to Instagram, Lynn Hsieh shines at 70",
+      "word_count": 1508,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/magazines/post-magazine/long-reads/article/3228310/pain-unbearable-viral-tree-man-extremely-rare-disease-had-his-dream-come-true-much-worse-was-come",
+      "title": "‘The pain is unbearable’: viral ‘tree man’ with extremely rare disease had his dream come true. But much worse was to come",
+      "word_count": 2028,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/travel/article/3375074/discover-namibias-resilient-wildlife-thriving-ancient-namib-desert",
+      "title": "Discover Namibia’s resilient wildlife thriving in the ancient Namib Desert",
+      "word_count": 1816,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/culture/article/3373428/stella-mas-mission-make-cantonese-opera-relevant-hong-kongs-children",
+      "title": "Stella Ma’s mission to make Cantonese opera relevant to Hong Kong’s children",
+      "word_count": 1264,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/travel/article/3375440/balis-fitness-boom-surfing-and-parties-mega-gym-mania-and-wild-workouts",
+      "title": "Bali’s fitness boom: from surfing and parties to mega-gym mania and wild workouts",
+      "word_count": 1565,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3376088/no-warning-no-mercy-why-china-moved-fast-topple-chen-jining",
+      "title": "No warning, no mercy: why China moved fast to topple Chen Jining",
+      "word_count": 1027,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3375928/leading-us-brain-scientist-doris-y-tsao-joins-chinese-university-has-not-been-built",
+      "title": "Leading US brain scientist Doris Tsao joins Chinese university that has not been built",
+      "word_count": 1197,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source",
+      "title": "‘Filled with excitement and gratitude’: Hong Kong’s first astronaut returns to Earth",
+      "word_count": 1167,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376084/trade-gold-and-culture-russian-envoy-pushes-closer-ties-hong-kong",
+      "title": "Trade, gold and culture: Russian envoy pushes for closer ties with Hong Kong",
+      "word_count": 1046,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3375834/hangzhous-culinary-revolution-food-desert-tech-boom-and-michelin-stars",
+      "title": "Hangzhou’s culinary revolution, from ‘food desert’ to a tech boom and Michelin stars",
+      "word_count": 1582,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3375465/was-women-only-bar-always-destined-fail-new-bar-camillo-replaces-xx-hong-kong",
+      "title": "Was this women-only bar always destined to fail? The new Bar Camillo replaces XX in Hong Kong",
+      "word_count": 1513,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376170/john-mearsheimer-jeffrey-sachs-and-zheng-yongnian-xi-trump-putin-meeting",
+      "title": "John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting",
+      "word_count": 5562,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3370823/susan-thornton-us-china-ties-post-midterms-and-averting-new-balloon-crisis",
+      "title": "Susan Thornton on US-China ties, post-midterms and averting a new balloon crisis",
+      "word_count": 4541,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3360243/wu-shicun-why-beijing-will-not-rule-out-scarborough-shoal-construction",
+      "title": "Wu Shicun on why Beijing will not rule out Scarborough Shoal construction",
+      "word_count": 5027,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3339480/zheng-yongnian-trump-venezuela-and-why-china-doesnt-want-separate-kitchen",
+      "title": "Zheng Yongnian on Trump, Venezuela and why China doesn’t want ‘a separate kitchen’",
+      "word_count": 4464,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/global-economy/article/3329426/liu-qian-chinese-innovation-us-rivalry-and-women-holding-half-sky",
+      "title": "Liu Qian on Chinese innovation, the US rivalry and women holding up half the sky",
+      "word_count": 3764,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3327746/fuchsia-dunlop-tells-how-she-fell-chinas-cuisine-and-names-her-perfect-dish",
+      "title": "Fuchsia Dunlop tells how she fell for China’s cuisine and names her perfect dish",
+      "word_count": 3752,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376330/abby-choi-murder-trial-defence-urges-jury-not-let-public-opinion-sway-verdict",
+      "title": "Abby Choi murder trial: defence urges jury not to let public opinion sway verdict",
+      "word_count": 1010,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376228/cooperation-key-global-security-amid-borderless-crime-john-lee-tells-interpol-assembly",
+      "title": "Cooperation key to global security amid borderless crime, John Lee tells Interpol assembly",
+      "word_count": 1201,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376114/abby-chois-ex-husband-deflects-blame-he-defends-claim-his-father-killed-her",
+      "title": "Abby Choi’s ex-husband deflects blame as he insists his father killed her",
+      "word_count": 1072,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376030/abby-choi-not-all-good-nothing-can-justify-ex-laws-brutality-court-hears",
+      "title": "Abby Choi ‘not all good’ but nothing can justify ex-in-laws’ ‘brutality’, court hears",
+      "word_count": 1084,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3376323/why-philippines-betting-chinese-wind-power-amid-security-concerns",
+      "title": "Why the Philippines is betting on Chinese wind power amid security concerns",
+      "word_count": 1156,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/people/article/3376279/indonesias-papua-spaceport-plan-faces-clan-revolt-russia-and-india-circle",
+      "title": "Indonesia’s Papua spaceport plan faces clan revolt as Russia and India circle",
+      "word_count": 1264,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc",
+      "title": "Duterte stands trial: ex-Philippine leader pleads not guilty in ICC case",
+      "word_count": 1013,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/opinion/article/3376068/southeast-asia-chinas-split-personality-stands-out",
+      "title": "The many Chinas Southeast Asia may see",
+      "word_count": 1044,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/opinion/article/3375242/steadier-us-china-relationship-still-leaves-southeast-asia-guard",
+      "title": "A steadier US-China relationship still leaves Southeast Asia on guard",
+      "word_count": 1122,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3376067/myanmars-asean-exit-talk-pariah-pushes-back",
+      "title": "Myanmar’s Asean exit talk: a pariah pushes back",
+      "word_count": 1978,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/people/article/3375235/marcos-jnr-promised-new-philippines-what-happened",
+      "title": "Marcos Jnr promised a ‘new Philippines’. What happened?",
+      "word_count": 2199,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3374368/pax-silica-means-peace-philippines-its-fight",
+      "title": "Pax Silica means peace. In the Philippines, it’s a fight",
+      "word_count": 2466,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3373473/all-memes-why-asias-gen-z-are-revolting",
+      "title": "By all memes: why Asia’s Gen Z are revolting",
+      "word_count": 2443,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3375989/eu-decline-asia-shouldnt-be-celebrating",
+      "title": "The EU is in decline. Asia shouldn’t be celebrating",
+      "word_count": 1010,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3375960/china-slams-us-tariff-proposals-analysts-say-trade-talks-remain-track",
+      "title": "China slams US tariff proposals, but analysts say trade talks remain on track",
+      "word_count": 1059,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/business/companies/article/3376118/why-macaus-gaming-tycoon-lawrence-ho-bets-big-longevity-industry",
+      "title": "Why Macau’s gaming tycoon Lawrence Ho bets big on longevity industry",
+      "word_count": 1539,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
     {
       "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
       "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
       "word_count": 1398,
       "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3375363/chinas-memory-chipmakers-are-catching-industry-leaders-what-happens-when-they-do",
+      "title": "China’s memory chipmakers are catching up to industry leaders. What happens when they do?",
+      "word_count": 1046,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3374765/shenzhen-once-fishing-village-now-chinas-robot-valley-takes-apec-stage",
+      "title": "Shenzhen – once a fishing village, now China’s ‘Robot Valley’ – takes the Apec stage",
+      "word_count": 2002,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3373746/chinas-tech-funding-divide-faces-test-fears-ai-bubble-rattle-markets",
+      "title": "China’s tech funding divide faces test as fears of an AI bubble rattle markets",
+      "word_count": 1845,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3371246/ai-promise-was-automation-reality-managing-digital-workers",
+      "title": "The AI promise was automation. The reality? Managing digital workers",
+      "word_count": 1901,
+      "quality": "fulltext_deep",
       "is_premium": false
     }
   ]
