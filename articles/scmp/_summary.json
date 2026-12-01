@@ -1,20 +1,20 @@
 {
-  "ts": "2026-12-01 17:04:43",
+  "ts": "2026-12-01 22:04:47",
   "v": "scmp_v4",
   "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/week-asia/economics/article/3376435/afghan-pakistan-gas-plans-get-saudi-led-revival-amid-hormuz-turmoil",
-      "title": "Afghan-Pakistan gas plans get a Saudi-led revival amid Hormuz turmoil",
-      "word_count": 1039,
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3376485/chuck-schumer-elected-us-senate-majority-leader-role-he-has-held-2017",
+      "title": "Schumer fends off leadership challenge to lead new US Senate majority",
+      "word_count": 1097,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/week-asia/politics/article/3376399/troops-saudi-arabia-outreach-iran-pakistans-calculated-risks",
-      "title": "Troops to Saudi Arabia, outreach to Iran: Pakistan’s ‘calculated risks’",
-      "word_count": 1021,
-      "quality": "fulltext",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376425/why-chinese-ev-makers-drive-cash-canadas-low-tariffs-has-hit-car-sales-snags",
+      "title": "Why Chinese EV makers’ drive to cash in on Canada’s low tariffs has hit car sales snags",
+      "word_count": 1546,
+      "quality": "fulltext_deep",
       "is_premium": false
     }
   ]
