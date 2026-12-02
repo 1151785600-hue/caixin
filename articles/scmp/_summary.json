@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-02 13:42:36",
+  "ts": "2026-12-02 22:27:04",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3375580/how-chinese-telescopes-are-hunting-lifes-building-blocks-tibet-deep-space",
+      "title": "How Chinese telescopes are hunting for life’s building blocks, from Tibet to deep space",
+      "word_count": 1372,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
