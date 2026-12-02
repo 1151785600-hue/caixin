@@ -1,19 +1,19 @@
 {
-  "ts": "2026-12-02 07:19:15",
+  "ts": "2026-12-02 11:40:45",
   "v": "scmp_v4",
   "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/postmag/wellness/article/3375644/okinawas-fabled-blue-zone-longevity-legacy-fades-21st-century-habits-take-their-toll",
-      "title": "Okinawa’s fabled ‘blue-zone’ longevity legacy fades as 21st century habits take their toll",
-      "word_count": 3334,
-      "quality": "fulltext_deep",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376515/decades-trips-just-2-state-visits-inside-kim-dynastys-china-diplomacy",
+      "title": "Decades of trips but just 2 state visits: inside the Kim dynasty’s China diplomacy",
+      "word_count": 1073,
+      "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3376539/teen-was-beaten-death-indonesia-vigilante-mobs-followed",
-      "title": "A teen was beaten to death in Indonesia. Vigilante mobs followed",
-      "word_count": 1286,
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3376482/jensen-huang-faces-congress-over-suspected-chinese-spy-ties-nvidia-chip-exports",
+      "title": "US lawmakers grill Nvidia CEO Jensen Huang in marathon hearing over chip exports",
+      "word_count": 1002,
       "quality": "fulltext",
       "is_premium": false
     }
