@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-02 19:54:03",
+  "ts": "2026-12-03 01:40:05",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-03/in-depth-how-restaurant-sales-proceeds-funded-hualalas-expansion-102511138.html",
+      "title": "In Depth: How Restaurant Sales Proceeds Funded Hualala’s Expansion",
+      "word_count": 649
+    }
+  ]
 }
