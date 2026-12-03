@@ -1,12 +1,17 @@
 {
-  "ts": "2026-12-03 01:40:05",
+  "ts": "2026-12-03 06:19:26",
   "v": "8.4",
-  "new_count": 1,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.caixinglobal.com/2026-12-03/in-depth-how-restaurant-sales-proceeds-funded-hualalas-expansion-102511138.html",
-      "title": "In Depth: How Restaurant Sales Proceeds Funded Hualala’s Expansion",
-      "word_count": 649
+      "url": "https://www.caixinglobal.com/2026-12-03/china-science-funding-official-under-investigation-after-surrendering-102511251.html",
+      "title": "China Science-Funding Official Under Investigation After Surrendering",
+      "word_count": 738
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-03/bonhams-pulls-three-chinese-bronzes-from-paris-sale-over-theft-concerns-102511277.html",
+      "title": "Bonhams Pulls Three Chinese Bronzes From Paris Sale Over Theft Concerns",
+      "word_count": 740
     }
   ]
 }
