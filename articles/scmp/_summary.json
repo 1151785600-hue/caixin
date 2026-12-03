@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-03 12:04:59",
+  "ts": "2026-12-03 15:44:42",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/week-asia/people/article/3376742/indonesias-prabowo-defends-tough-reforms-warns-more-firings-anti-corruption-drive",
-      "title": "Indonesia’s Prabowo defends tough reforms, warns of more firings in anti-corruption drive",
-      "word_count": 1199,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
