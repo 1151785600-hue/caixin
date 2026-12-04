@@ -1,20 +1,13 @@
 {
-  "ts": "2026-12-04 21:25:37",
+  "ts": "2026-12-04 23:04:51",
   "v": "scmp_v4",
-  "new_count": 2,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe",
-      "title": "A misread paper, a market panic and the real question: is encryption still safe?",
-      "word_count": 1298,
+      "url": "https://www.scmp.com/economy/china-economy/article/3376878/why-are-more-young-couples-china-saying-no-extravagant-traditional-weddings",
+      "title": "Why are more young couples in China saying no to extravagant traditional weddings?",
+      "word_count": 1367,
       "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/native/topics/new-digital-currency/article/3376690/hsbc-brings-digital-currency-masses-hong-kongs-first-bank-issued-stablecoin",
-      "title": "HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin",
-      "word_count": 3361,
-      "quality": "fulltext_deep",
       "is_premium": false
     }
   ]
