@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-04 15:43:28",
+  "ts": "2026-12-04 18:28:26",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376872/clp-power-vows-provide-enough-electricity-fuel-ai-development-northern-metropolis",
-      "title": "Hong Kong’s CLP pledges enough power to fuel AI hub, Northern Metropolis growth",
-      "word_count": 1058,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376843/trial-shows-how-sensible-arrangement-between-abby-choi-partner-ex-husband-fell-apart",
-      "title": "Trial shows how ‘sensible arrangement’ between Abby Choi, partner, ex-husband fell apart",
-      "word_count": 1119,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
