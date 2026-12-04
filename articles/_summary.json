@@ -1,6 +1,37 @@
 {
-  "ts": "2026-12-04 03:55:57",
+  "ts": "2026-12-04 12:45:23",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 6,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-04/obituary-zhu-weijiu-legal-scholar-who-helped-citizens-sue-government-dies-at-82-102511791.html",
+      "title": "Obituary: Zhu Weijiu, Legal Scholar Who Helped Citizens Sue Government, Dies at 82",
+      "word_count": 839
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-04/china-sets-goals-to-expand-free-education-add-high-school-places-102511757.html",
+      "title": "China Sets Goals to Expand Free Education, Add High-School Places",
+      "word_count": 572
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-04/analysis-in-chinas-chip-boom-designers-wont-be-first-to-benefit-102511798.html",
+      "title": "Analysis: In China’s Chip Boom, Designers Won’t Be First to Benefit",
+      "word_count": 669
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-04/chinas-stock-indexes-tilt-toward-tech-in-year-end-reshuffle-102511818.html",
+      "title": "China’s Stock Indexes Tilt Toward Tech in Year-End Reshuffle",
+      "word_count": 359
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-04/prabowo-targets-closure-of-1000-indonesian-state-firms-by-august-2027-102511667.html",
+      "title": "Prabowo Targets Closure of 1,000 Indonesian State Firms by August 2027",
+      "word_count": 618
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html",
+      "title": "In Depth: U.S. AI Chip Controls Disrupt Southeast Asia’s Data Center Boom",
+      "word_count": 840
+    }
+  ]
 }
