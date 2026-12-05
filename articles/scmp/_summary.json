@@ -1,13 +1,20 @@
 {
-  "ts": "2026-12-05 12:48:20",
+  "ts": "2026-12-05 16:09:33",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3376976/japans-military-build-gains-steam-analysts-say-it-may-be-hard-reverse",
-      "title": "As Japan’s military build-up gains steam, analysts say it may be hard to reverse",
-      "word_count": 1875,
-      "quality": "fulltext_deep",
+      "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
+      "title": "China’s interest in trimaran warships deepens as satellite spots new vessel",
+      "word_count": 1012,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3376725/why-higher-snow-leopard-count-does-not-mean-cats-are-safe",
+      "title": "Why a higher snow leopard count does not mean the cats are safe",
+      "word_count": 1031,
+      "quality": "fulltext",
       "is_premium": false
     }
   ]
