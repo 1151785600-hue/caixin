@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-05 11:31:27",
+  "ts": "2026-12-05 15:14:33",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-03/in-depth-chinas-battery-expansion-boom-tests-beijings-push-to-curb-overcapacity-102511337.html",
+      "title": "In Depth: China’s Battery Expansion Boom Tests Beijing’s Push to Curb Overcapacity",
+      "word_count": 1001
+    }
+  ]
 }
