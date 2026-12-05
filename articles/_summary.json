@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-04 22:13:35",
+  "ts": "2026-12-05 05:50:09",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-05/in-depth-the-rise-and-unraveling-of-megaspeeds-ai-computing-business-102511939.html",
+      "title": "In Depth: The Rise and Unraveling of Megaspeed’s AI Computing Business",
+      "word_count": 1371
+    }
+  ]
 }
