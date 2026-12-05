@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-05 21:12:58",
+  "ts": "2026-12-05 22:39:12",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376967/old-allies-new-terms-why-philippines-caught-between-donald-trump-and-china",
+      "title": "Old allies, new terms: why the Philippines is caught between Donald Trump and China",
+      "word_count": 2023,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
