@@ -1,17 +1,12 @@
 {
-  "ts": "2026-12-07 05:57:11",
+  "ts": "2026-12-07 12:44:15",
   "v": "8.4",
-  "new_count": 2,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.caixinglobal.com/2026-12-07/cover-story-when-tech-enabled-scammers-drain-accounts-who-pays-102512377.html",
-      "title": "Cover Story: When Tech-Enabled Scammers Drain Accounts, Who Pays?",
-      "word_count": 781
-    },
-    {
-      "url": "https://www.caixinglobal.com/2026-12-04/in-depth-after-a-funding-frenzy-chinas-humanoid-robot-makers-face-a-freeze-102511669.html",
-      "title": "In Depth: After a Funding Frenzy, China’s Humanoid-Robot Makers Face a Freeze",
-      "word_count": 715
+      "url": "https://www.caixinglobal.com/2026-12-07/in-depth-jinke-rescue-falters-as-chinese-property-developer-faces-delisting-102512797.html",
+      "title": "In Depth: Jinke Rescue Falters as Chinese Property Developer Faces Delisting",
+      "word_count": 532
     }
   ]
 }
