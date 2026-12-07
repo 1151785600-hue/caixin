@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<title>A misread paper, a market panic and the real question: is encryption still safe?</title>
+<style>body{font-family:"Georgia","Times New Roman",serif;max-width:720px;margin:0 auto;padding:40px 20px;color:#222;line-height:1.9}
+h1{font-size:18pt;color:#1a1a2e;margin-bottom:6px;line-height:1.3}
+.meta{font-size:9pt;color:#999;margin-bottom:30px}
+p{margin-bottom:12px}
+.src{font-size:8.5pt;color:#aaa;margin-top:40px;border-top:1px solid #eee;padding-top:12px}</style></head><body>
+<h1>A misread paper, a market panic and the real question: is encryption still safe?</h1>
+<div class="meta">SCMP | FREE  | 1298 words | 2026-12-07</div>
+<p>A misinterpretation of cryptography research and the speculation that followed helped wipe 10 per cent off the value of a major cryptocurrency and prompted a rare “migrate immediately” warning from the US National Security Agency.</p>
+<p>The panic was built on a misunderstanding – but the technical claim underneath it deserves serious scrutiny.</p>
+<p>On November 30, the US artificial intelligence company Anthropic published four theoretical papers on lattice cryptography – a branch of encryption designed to resist attacks by quantum computers.</p>
+<p>A week earlier, users on the social media platform X had already exaggerated the findings, escalating claims from “AI breaks RSA” to “classical computers achieve what quantum computers were supposed to do”.</p>
+<p>Then, on December 2, the NSA advised operators of national security systems to accelerate migration to post-quantum cryptography – encryption built to withstand future quantum attacks – and eight technology companies publicly backed faster migration.</p>
+<p>The combination was read by markets as a countdown to a break.</p>
+<p>In fact, it raised three harder questions: Are existing encryption systems still safe? Did Anthropic’s result draw on work already published by Chinese scientists? And how will AI change the direction of cryptography?</p>
+<p>The origin of the episode is not complicated. Before Anthropic published its papers, X users had turned the news into “RSA has been broken by a large language model”.</p>
+<p>RSA is a public-key encryption system based on the difficulty of factoring large numbers: multiplying two large primes to get a product is easy, but working backwards from the product to the two factors is hard. RSA underpins many website authentication systems and software signatures.</p>
+<p>Nadim Kobeissi, a French-Lebanese applied cryptographer, obtained a copy of the papers before Anthropic released them and posted on X on November 30 that the work had nothing to do with RSA and that the rumours were “wildly wrong”.</p>
+<p>The NSA’s response pushed market sentiment further.</p>
+<p>The same day, eight technology companies jointly announced that they would migrate “as soon as possible” and technology entrepreneur Elon Musk reposted the NSA message with the comment “older protocols are no longer secure”.</p>
+<p>Those signals compounded fears, and on Wednesday the cryptocurrency market sold off sharply. Bitcoin, a mainstream cryptocurrency, briefly fell to US$53,100, its lowest level since September 2024.</p>
+<p>But once the rumours are separated from the papers, the technical content needs to be assessed on its own terms.</p>
+<p>In 1994, mathematician Peter Shor proved that a quantum computer – a machine that uses quantum-mechanical effects to perform computation – could quickly solve the large-number factoring problem.</p>
+<p>But real quantum computers have never been built at the required scale, and engineering obstacles have kept that theoretical threat outside reality.</p>
+<p>The Cryptography Incident Review Group (CIRG) – a panel of 21 cryptographers from institutions such as Stanford University, the Massachusetts Institute of Technology and IBM Research, with one of RSA’s inventors among its members – assessed that the Anthropic-related algorithm would currently require “galactic” computational resources far beyond any practical range, and that it has shown no practical progress.</p>
+<p>What Anthropic actually offered was an algorithm generated with the help of an unreleased large language model that, in theory, could allow a quantum computer to solve certain structured-lattice problems faster.</p>
+<p>Structured-lattice cryptography is one of the routes in the global migration to post-quantum cryptography.</p>
+<p>The US National Institute of Standards and Technology (NIST) in 2024 standardised ML-KEM for key encapsulation, ML-DSA for digital signatures and SLH-DSA for hash-based signatures.</p>
+<p>The mathematical foundations of the first two include the learning with errors (LWE) problem, one of the core hard problems in lattice cryptography.</p>
+<p>The result has undoubtedly shaken the academic community’s theoretical assessment of the reliability of lattice cryptography.</p>
+<p>Are existing encryption systems still safe?</p>
+<p>For RSA and currently deployed lattice parameters, the answer remains: safe, but the shelf life of “safe” is becoming less certain.</p>
+<p>CIRG found no improvement in classical attacks on mainstream lattice cryptosystems and no progress in quantum attacks on unstructured lattices. Anthropic itself acknowledged that the result has “no practical real-world consequences for today’s security systems”.</p>
+<p>But the paper may have reduced long-term confidence in structured lattices, and ML-KEM and ML-DSA rely precisely on structured lattices. This is a theoretical credit downgrade, not a real-world break-in.</p>
+<p>At a US House of Representatives hearing on how AI is improving people’s lives, the congressman George Whitesides asked mathematician Terence Tao what AI brings to encryption.</p>
+<p>Tao replied: “So far, our most important systems are still safe. But the situation is changing very fast. I would imagine within a year, at least one major crypto system will have one major weakness exposed.”</p>
+<p>Did Anthropic draw on Chinese scientists’ published work?</p>
+<p>This is another interesting point: similar research ideas appeared in China earlier, but the timeline and degree of overlap are difficult to disentangle.</p>
+<p>Wang Chao, a professor at Shanghai University, and his team began similar research using D-Wave quantum computers some time ago.</p>
+<p>In an interview with the South China Morning Post on Tuesday, Wang said his team publicly disclosed a patent in February this year on using quantum annealing algorithms to solve post-quantum cryptography problems.</p>
+<p>In April, the team submitted an article including real-machine test results to Tsinghua Science and Technology, an English-language journal published by Tsinghua University. Those results were published on November 18 and are fully open access online – earlier than Anthropic’s announcement.</p>
+<p>In the patent and paper, Wang’s team proposed using the physical properties of quantum computers from Canada’s D-Wave to break the LWE problem in lattice cryptography – the same LWE that is a mathematical foundation of ML-KEM and ML-DSA.</p>
+<p>If only checking the conclusions, this is quite similar to Anthropic’s result.</p>
+<p>Wang did not dwell on whether Anthropic had learned from the published work, because Anthropic’s research result came without an accompanying timeline.</p>
+<p>He merely pointed out that Anthropic has not yet validated its algorithm through real-machine experiments, and said he is very curious whether the company will publish the next step in the theory.</p>
+<p>How will AI change the direction of cryptography?</p>
+<p>Wang argues that, with the backing of computing power, AI will inevitably push past the boundaries of traditional mathematical methods, and that “mathematics + artificial intelligence + computing power” is the way forward. Such tool-driven innovation, he says, ultimately cannot be resisted.</p>
+<p>He sees AI as essentially a tool for solving mathematical problems: before the concept of large models existed, quantum annealing itself had a kind of “AI-like” global optimisation characteristic, and his team has been pursuing this line of thinking for 16 years.</p>
+<p>He also draws boundaries. Although AI is very helpful in basic programming, its current level in quantum algorithm design is still limited. His group has not yet used large models to assist its research, but he expects AI to learn those capabilities quickly.</p>
+<p>He also cautions that the quantum-computer algorithms currently being studied are not yet capable of affecting real-world security: even if RSA-1024 were broken, encryption could be extended to RSA-4096, and building the corresponding quantum computer would still take decades.</p>
+<p>But such research changes expectations. Every advance against RSA accelerates the arrival of Q-day – the day when quantum computers become capable of breaking today’s mainstream public-key cryptography.</p>
+<p>Tao’s warning points to another side of the problem: “AI may produce answers faster than humans can understand them, and review standards designed to catch human error and fraud may simply not hold up against top AI models.”</p>
+<p>In cryptography, that could mean that if a large model proposes an attack algorithm, human cryptographers may need months or even years to determine whether it is a genuine breakthrough or merely a paper advance in the asymptotic sense.</p>
+<div class="src">原文：<a href="https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe">https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe</a></div></body></html>
