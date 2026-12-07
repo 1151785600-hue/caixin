@@ -1,6 +1,17 @@
 {
-  "ts": "2026-12-06 22:07:11",
+  "ts": "2026-12-07 05:57:11",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 2,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-07/cover-story-when-tech-enabled-scammers-drain-accounts-who-pays-102512377.html",
+      "title": "Cover Story: When Tech-Enabled Scammers Drain Accounts, Who Pays?",
+      "word_count": 781
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-04/in-depth-after-a-funding-frenzy-chinas-humanoid-robot-makers-face-a-freeze-102511669.html",
+      "title": "In Depth: After a Funding Frenzy, China’s Humanoid-Robot Makers Face a Freeze",
+      "word_count": 715
+    }
+  ]
 }
