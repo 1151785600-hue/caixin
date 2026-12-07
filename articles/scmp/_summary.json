@@ -1,13 +1,20 @@
 {
-  "ts": "2026-12-07 20:35:04",
+  "ts": "2026-12-07 23:24:44",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/postmag/passions/article/3376833/george-russells-2026-triumphs-trials-and-teamwork-pursuit-f1-glory",
-      "title": "Exclusive: F1 driver George Russell on triumphs, trials and teamwork in the pursuit of glory",
-      "word_count": 2234,
-      "quality": "fulltext_deep",
+      "url": "https://www.scmp.com/news/us/article/3377201/chinese-students-struggle-us-visa-limbo-seek-beijings-help",
+      "title": "Chinese students struggle with US visa limbo, seek Beijing’s help",
+      "word_count": 1046,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377063/populist-scramble-voters-west-forgot",
+      "title": "The populist scramble for the voters the West forgot",
+      "word_count": 1430,
+      "quality": "fulltext",
       "is_premium": false
     }
   ]
