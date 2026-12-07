@@ -1,13 +1,13 @@
 {
-  "ts": "2026-12-07 14:28:29",
+  "ts": "2026-12-07 20:35:04",
   "v": "scmp_v4",
   "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/week-asia/politics/article/3377145/malaysias-latest-deportation-myanmar-nationals-spurs-rights-concerns",
-      "title": "Malaysia’s latest deportation of Myanmar nationals spurs rights concerns",
-      "word_count": 1092,
-      "quality": "fulltext",
+      "url": "https://www.scmp.com/postmag/passions/article/3376833/george-russells-2026-triumphs-trials-and-teamwork-pursuit-f1-glory",
+      "title": "Exclusive: F1 driver George Russell on triumphs, trials and teamwork in the pursuit of glory",
+      "word_count": 2234,
+      "quality": "fulltext_deep",
       "is_premium": false
     }
   ]
