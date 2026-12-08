@@ -1,19 +1,19 @@
 {
-  "ts": "2026-12-08 15:01:41",
+  "ts": "2026-12-08 19:22:23",
   "v": "scmp_v4",
   "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
-      "title": "What to expect when Xi Jinping and Donald Trump meet for a 4th time in 2026",
-      "word_count": 1508,
-      "quality": "fulltext_deep",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges",
+      "title": "Megaspeed-linked Chinese CEO diverted Nvidia AI chips to China, US indictment alleges",
+      "word_count": 1094,
+      "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/china/military/article/3377263/zhuhai-air-show-flying-blade-highlights-chinas-push-modular-naval-drones",
-      "title": "Zhuhai air show: Flying Blade highlights China’s push for modular naval drones",
-      "word_count": 1319,
+      "url": "https://www.scmp.com/postmag/wellness/article/3376847/healthspan-vs-lifespan-new-science-healthy-ageing",
+      "title": "Healthspan vs lifespan: the new science of healthy ageing",
+      "word_count": 1492,
       "quality": "fulltext",
       "is_premium": false
     }
