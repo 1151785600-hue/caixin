@@ -1,26 +1,19 @@
 {
-  "ts": "2026-12-08 11:41:27",
+  "ts": "2026-12-08 15:01:41",
   "v": "scmp_v4",
-  "new_count": 3,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/politics/article/3377262/how-chinese-vice-premier-zhang-guoqings-dual-shanghai-role-buys-beijing-time-2027",
-      "title": "How Chinese Vice-Premier Zhang Guoqing’s dual Shanghai role buys Beijing time before 2027",
-      "word_count": 1185,
-      "quality": "fulltext",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
+      "title": "What to expect when Xi Jinping and Donald Trump meet for a 4th time in 2026",
+      "word_count": 1508,
+      "quality": "fulltext_deep",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377231/great-reversal-how-europes-free-traders-turned-china-hawks",
-      "title": "The great reversal: how Europe’s free traders turned into China hawks",
-      "word_count": 1338,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3377307/indonesia-pledged-20000-troops-gaza-why-wont-it-deploy-yet",
-      "title": "Indonesia pledged 20,000 troops for Gaza. Why won’t it deploy yet?",
-      "word_count": 1081,
+      "url": "https://www.scmp.com/news/china/military/article/3377263/zhuhai-air-show-flying-blade-highlights-chinas-push-modular-naval-drones",
+      "title": "Zhuhai air show: Flying Blade highlights China’s push for modular naval drones",
+      "word_count": 1319,
       "quality": "fulltext",
       "is_premium": false
     }
