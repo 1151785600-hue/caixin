@@ -1,13 +1,27 @@
 {
-  "ts": "2026-12-08 04:53:21",
+  "ts": "2026-12-08 11:41:27",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 3,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3321056/80-years-wwii-chinas-interests-lie-peaceful-asia-pacific-rana-mitter",
-      "title": "80 years on from WWII, China’s interests lie in peaceful Asia-Pacific: Rana Mitter",
-      "word_count": 4368,
-      "quality": "fulltext_deep",
+      "url": "https://www.scmp.com/news/china/politics/article/3377262/how-chinese-vice-premier-zhang-guoqings-dual-shanghai-role-buys-beijing-time-2027",
+      "title": "How Chinese Vice-Premier Zhang Guoqing’s dual Shanghai role buys Beijing time before 2027",
+      "word_count": 1185,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377231/great-reversal-how-europes-free-traders-turned-china-hawks",
+      "title": "The great reversal: how Europe’s free traders turned into China hawks",
+      "word_count": 1338,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377307/indonesia-pledged-20000-troops-gaza-why-wont-it-deploy-yet",
+      "title": "Indonesia pledged 20,000 troops for Gaza. Why won’t it deploy yet?",
+      "word_count": 1081,
+      "quality": "fulltext",
       "is_premium": false
     }
   ]
