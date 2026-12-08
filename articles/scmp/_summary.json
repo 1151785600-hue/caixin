@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-08 19:22:23",
+  "ts": "2026-12-08 21:36:23",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges",
-      "title": "Megaspeed-linked Chinese CEO diverted Nvidia AI chips to China, US indictment alleges",
-      "word_count": 1094,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/wellness/article/3376847/healthspan-vs-lifespan-new-science-healthy-ageing",
-      "title": "Healthspan vs lifespan: the new science of healthy ageing",
-      "word_count": 1492,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
