@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-07 22:29:16",
+  "ts": "2026-12-08 01:10:21",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-08/china-names-vice-premier-zhang-guoqing-as-shanghai-party-chief-102513010.html",
+      "title": "China Names Vice Premier Zhang Guoqing as Shanghai Party Chief",
+      "word_count": 356
+    }
+  ]
 }
