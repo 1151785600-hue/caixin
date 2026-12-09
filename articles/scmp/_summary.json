@@ -1,6 +1,91 @@
 {
-  "ts": "2026-12-08 21:36:23",
+  "ts": "2026-12-08 23:58:33",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 12,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377307/indonesia-pledged-20000-troops-gaza-why-wont-it-deploy-yet",
+      "title": "Indonesia pledged 20,000 troops for Gaza. Why won’t it deploy yet?",
+      "word_count": 1081,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3376885/dirty-business-how-thailand-became-e-waste-dumping-ground",
+      "title": "Dirty business: how Thailand became an e-waste dumping ground",
+      "word_count": 2204,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3376067/myanmars-asean-exit-talk-pariah-pushes-back",
+      "title": "Myanmar’s Asean exit talk: a pariah pushes back",
+      "word_count": 1978,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/people/article/3375235/marcos-jnr-promised-new-philippines-what-happened",
+      "title": "Marcos Jnr promised a ‘new Philippines’. What happened?",
+      "word_count": 2199,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3374368/pax-silica-means-peace-philippines-its-fight",
+      "title": "Pax Silica means peace. In the Philippines, it’s a fight",
+      "word_count": 2466,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3377013/lars-hendrik-roller-why-he-sees-path-deal-even-china-eu-talks-face-long-haul",
+      "title": "Lars-Hendrik Roller on why he sees path to a deal, even as China-EU talks face a long haul",
+      "word_count": 2692,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3376878/why-are-more-young-couples-china-saying-no-extravagant-traditional-weddings",
+      "title": "Why are more young couples in China saying no to extravagant traditional weddings?",
+      "word_count": 1367,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/article/3376916/can-space-diplomacy-hold-us-and-china-race-back-moon",
+      "title": "Can ‘space diplomacy’ hold as the US and China race back to the moon?",
+      "word_count": 1264,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3375363/chinas-memory-chipmakers-are-catching-industry-leaders-what-happens-when-they-do",
+      "title": "China’s memory chipmakers are catching up to industry leaders. What happens when they do?",
+      "word_count": 1046,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3374765/shenzhen-once-fishing-village-now-chinas-robot-valley-takes-apec-stage",
+      "title": "Shenzhen – once a fishing village, now China’s ‘Robot Valley’ – takes the Apec stage",
+      "word_count": 2002,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3373746/chinas-tech-funding-divide-faces-test-fears-ai-bubble-rattle-markets",
+      "title": "China’s tech funding divide faces test as fears of an AI bubble rattle markets",
+      "word_count": 1845,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3371246/ai-promise-was-automation-reality-managing-digital-workers",
+      "title": "The AI promise was automation. The reality? Managing digital workers",
+      "word_count": 1901,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
