@@ -1,40 +1,19 @@
 {
-  "ts": "2026-12-09 12:24:00",
+  "ts": "2026-12-09 17:31:20",
   "v": "scmp_v4",
-  "new_count": 5,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
-      "title": "Asian-American stars face pressure to speak out over killing of Jacky Liang in New York",
-      "word_count": 1039,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377460/after-years-sidelines-europe-eyes-big-leagues-economic-power-politics",
+      "title": "After years on the sidelines, Europe eyes the big leagues of economic power politics",
+      "word_count": 1252,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3369211/hong-kong-guangdong-exploring-rich-tapestry-cantonese-culinary-traditions",
-      "title": "From Hong Kong to Guangdong, exploring the rich tapestry of Cantonese culinary traditions",
-      "word_count": 1308,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377464/indonesia-hails-tempehs-unesco-status-even-makers-face-soaring-soybean-costs",
-      "title": "Indonesia hails tempeh’s Unesco status even as makers face soaring soybean costs",
-      "word_count": 1108,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/economics/article/3377338/indonesia-philippines-seek-cptpp-shield-us-tariffs-steep-cost",
-      "title": "Indonesia, Philippines seek CPTPP shield from US tariffs – but at steep cost",
-      "word_count": 1108,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
-      "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
-      "word_count": 1398,
+      "url": "https://www.scmp.com/week-asia/economics/article/3377466/indias-myanmar-trade-route-solves-strategic-headache-faces-commercial-test",
+      "title": "India’s Myanmar trade route solves strategic headache but faces commercial test",
+      "word_count": 1007,
       "quality": "fulltext",
       "is_premium": false
     }
