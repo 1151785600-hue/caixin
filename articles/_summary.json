@@ -1,6 +1,17 @@
 {
-  "ts": "2026-12-09 01:01:36",
+  "ts": "2026-12-09 09:21:10",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 2,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-09/china-adds-to-gold-reserves-despite-price-slide-102513558.html",
+      "title": "China Adds to Gold Reserves Despite Price Slide",
+      "word_count": 698
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-09/in-depth-hong-kong-and-singapore-step-up-battle-for-global-capital-102513526.html",
+      "title": "In Depth: Hong Kong and Singapore Step Up Battle for Global Capital",
+      "word_count": 607
+    }
+  ]
 }
