@@ -1,166 +1,40 @@
 {
-  "ts": "2026-12-09 01:44:41",
+  "ts": "2026-12-09 12:24:00",
   "v": "scmp_v4",
-  "new_count": 23,
+  "new_count": 5,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges",
-      "title": "US indicts Megaspeed-linked executive in US$2.5 billion Nvidia chip-smuggling case",
-      "word_count": 1166,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
+      "title": "Asian-American stars face pressure to speak out over killing of Jacky Liang in New York",
+      "word_count": 1039,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
-      "title": "What to expect when Xi Jinping and Donald Trump meet for a fourth time in 2026",
-      "word_count": 1508,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3377263/zhuhai-air-show-flying-blade-highlights-chinas-push-modular-naval-drones",
-      "title": "Zhuhai air show: Flying Blade highlights China’s push for modular naval drones",
-      "word_count": 1352,
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3369211/hong-kong-guangdong-exploring-rich-tapestry-cantonese-culinary-traditions",
+      "title": "From Hong Kong to Guangdong, exploring the rich tapestry of Cantonese culinary traditions",
+      "word_count": 1308,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/postmag/native/topics/new-digital-currency/article/3376690/hsbc-brings-digital-currency-masses-hong-kongs-first-bank-issued-stablecoin",
-      "title": "HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin",
-      "word_count": 3361,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/wellness/article/3375644/okinawas-fabled-blue-zone-longevity-legacy-fades-21st-century-habits-take-their-toll",
-      "title": "Okinawa’s fabled ‘blue-zone’ longevity legacy fades as 21st century habits take their toll",
-      "word_count": 3334,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/culture/article/3375450/chinese-blue-collar-workers-literature-finds-new-global-audience",
-      "title": "Chinese blue-collar workers’ literature finds a new global audience",
-      "word_count": 2213,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/wellness/article/3376847/healthspan-vs-lifespan-new-science-healthy-ageing",
-      "title": "Healthspan vs lifespan: the new science of healthy ageing",
-      "word_count": 1492,
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377464/indonesia-hails-tempehs-unesco-status-even-makers-face-soaring-soybean-costs",
+      "title": "Indonesia hails tempeh’s Unesco status even as makers face soaring soybean costs",
+      "word_count": 1108,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/postmag/travel/article/3375440/balis-fitness-boom-surfing-and-parties-mega-gym-mania-and-wild-workouts",
-      "title": "Bali’s fitness boom: from surfing and parties to mega-gym mania and wild workouts",
-      "word_count": 1565,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/passions/article/3376833/george-russells-2026-triumphs-trials-and-teamwork-pursuit-f1-glory",
-      "title": "Exclusive: F1 driver George Russell on triumphs, trials and teamwork in the pursuit of glory",
-      "word_count": 2234,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/sport/hong-kong/article/3376958/record-backing-sports-events-hong-kong-not-diluting-quality-says-m-mark-chief",
-      "title": "Record backing for sports events in Hong Kong not diluting quality, M Mark chief says",
-      "word_count": 1196,
+      "url": "https://www.scmp.com/week-asia/economics/article/3377338/indonesia-philippines-seek-cptpp-shield-us-tariffs-steep-cost",
+      "title": "Indonesia, Philippines seek CPTPP shield from US tariffs – but at steep cost",
+      "word_count": 1108,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376872/clp-power-vows-provide-enough-electricity-fuel-ai-development-northern-metropolis",
-      "title": "Hong Kong’s CLP pledges enough power to fuel AI hub, Northern Metropolis growth",
-      "word_count": 1058,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source",
-      "title": "‘Filled with excitement and gratitude’: Hong Kong’s first astronaut returns to Earth",
-      "word_count": 1167,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3375834/hangzhous-culinary-revolution-food-desert-tech-boom-and-michelin-stars",
-      "title": "Hangzhou’s culinary revolution, from ‘food desert’ to a tech boom and Michelin stars",
-      "word_count": 1582,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3375465/was-women-only-bar-always-destined-fail-new-bar-camillo-replaces-xx-hong-kong",
-      "title": "Was this women-only bar always destined to fail? The new Bar Camillo replaces XX in Hong Kong",
-      "word_count": 1513,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3370823/susan-thornton-us-china-ties-post-midterms-and-averting-new-balloon-crisis",
-      "title": "Susan Thornton on US-China ties, post-midterms and averting a new balloon crisis",
-      "word_count": 4541,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3360243/wu-shicun-why-beijing-will-not-rule-out-scarborough-shoal-construction",
-      "title": "Wu Shicun on why Beijing will not rule out Scarborough Shoal construction",
-      "word_count": 5027,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3339480/zheng-yongnian-trump-venezuela-and-why-china-doesnt-want-separate-kitchen",
-      "title": "Zheng Yongnian on Trump, Venezuela and why China doesn’t want ‘a separate kitchen’",
-      "word_count": 4464,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/economy/global-economy/article/3329426/liu-qian-chinese-innovation-us-rivalry-and-women-holding-half-sky",
-      "title": "Liu Qian on Chinese innovation, the US rivalry and women holding up half the sky",
-      "word_count": 3764,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/politics/article/3327746/fuchsia-dunlop-tells-how-she-fell-chinas-cuisine-and-names-her-perfect-dish",
-      "title": "Fuchsia Dunlop tells how she fell for China’s cuisine and names her perfect dish",
-      "word_count": 3752,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3321056/80-years-wwii-chinas-interests-lie-peaceful-asia-pacific-rana-mitter",
-      "title": "80 years on from WWII, China’s interests lie in peaceful Asia-Pacific: Rana Mitter",
-      "word_count": 4368,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376843/trial-shows-how-sensible-arrangement-between-abby-choi-partner-ex-husband-fell-apart",
-      "title": "Trial shows how ‘sensible arrangement’ between Abby Choi, partner, ex-husband fell apart",
-      "word_count": 1119,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
-      "title": "Guilty of ‘butchery’: ex-husband, 2 former in-laws convicted of murdering Abby Choi",
-      "word_count": 1527,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/economics/article/3377336/competition-between-singapore-and-hong-kong-drives-progress-trade-veteran-says",
-      "title": "Competition between Singapore and Hong Kong drives progress, trade veteran says",
-      "word_count": 1280,
+      "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+      "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
+      "word_count": 1398,
       "quality": "fulltext",
       "is_premium": false
     }
