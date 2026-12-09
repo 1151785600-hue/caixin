@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-09 17:31:20",
+  "ts": "2026-12-09 22:10:23",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377460/after-years-sidelines-europe-eyes-big-leagues-economic-power-politics",
-      "title": "After years on the sidelines, Europe eyes the big leagues of economic power politics",
-      "word_count": 1252,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/economics/article/3377466/indias-myanmar-trade-route-solves-strategic-headache-faces-commercial-test",
-      "title": "India’s Myanmar trade route solves strategic headache but faces commercial test",
-      "word_count": 1007,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
