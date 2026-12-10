@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-10 03:59:45",
+  "ts": "2026-12-10 06:09:41",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/politics/article/3377434/stabilise-reset-deliver-what-zhang-guoqings-shanghai-mission-looks",
-      "title": "Stabilise, reset, deliver: what Zhang Guoqing’s Shanghai mission looks like",
-      "word_count": 1366,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3377501/beyond-elon-musk-southeast-asias-luxury-island-boom-stirs-development-debate",
-      "title": "Beyond Elon Musk: Southeast Asia’s luxury island boom stirs development debate",
-      "word_count": 1571,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
