@@ -1,13 +1,13 @@
 {
-  "ts": "2026-12-10 19:03:49",
+  "ts": "2026-12-10 23:48:47",
   "v": "scmp_v4",
   "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs",
-      "title": "Brazil may break G20 consensus in Miami and line up with China, Canada on tariffs",
-      "word_count": 1518,
-      "quality": "fulltext_deep",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+      "title": "Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance",
+      "word_count": 1083,
+      "quality": "fulltext",
       "is_premium": false
     }
   ]
