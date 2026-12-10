@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-10 05:19:58",
+  "ts": "2026-12-10 12:45:14",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-10/guangzhou-backs-eldercare-trusts-as-chinas-population-ages-102513975.html",
+      "title": "Guangzhou Backs Eldercare Trusts as China’s Population Ages",
+      "word_count": 924
+    }
+  ]
 }
