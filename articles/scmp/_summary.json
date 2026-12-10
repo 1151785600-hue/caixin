@@ -1,6 +1,42 @@
 {
-  "ts": "2026-12-10 06:09:41",
+  "ts": "2026-12-10 15:06:24",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 5,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3377610/us-army-reassigns-typhon-missile-battalion-pacific-command-china-takes-priority",
+      "title": "US Army reassigns Typhon missile battalion to Pacific command as China takes priority",
+      "word_count": 1084,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3377540/how-do-you-stop-drone-swarm-arms-makers-zhuhai-offer-answers-modern-threat",
+      "title": "How do you stop a drone swarm? Arms makers in Zhuhai offer answers to a modern threat",
+      "word_count": 1326,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3317901/southern-turkeys-hatay-cuisine-how-mediterranean-hub-silk-road-gave-birth-600-dishes",
+      "title": "Southern Turkey’s Hatay cuisine: how a Mediterranean hub on the Silk Road gave birth to 600 dishes",
+      "word_count": 1244,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377598/pakistan-seeks-western-help-after-deadly-breach-us9-billion-mine",
+      "title": "Pakistan seeks Western help after deadly breach at US$9 billion mine",
+      "word_count": 1114,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377577/sheikh-hasinas-sabotage-claim-points-bangladesh-return-she-may-never-make",
+      "title": "Sheikh Hasina’s ‘sabotage’ claim points to Bangladesh return she may never make",
+      "word_count": 1178,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
