@@ -1,6 +1,252 @@
 {
-  "ts": "2026-12-11 07:58:35",
+  "ts": "2026-12-11 16:07:57",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 35,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3362042/brazil-turns-china-trade-deal-after-trumps-tariffs-years-resistance-end",
+      "title": "Brazil turns to China trade deal after Trump’s tariffs, as years of resistance end",
+      "word_count": 1237,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3361878/fake-ice-raids-and-kidnapping-drills-how-chinese-teens-prepare-us-college",
+      "title": "Fake ICE raids and kidnapping drills: how Chinese teens prepare for US college",
+      "word_count": 1041,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3363824/zhu-rongji-reformer-who-led-chinas-economic-transformation-through-minefield-or-abyss",
+      "title": "Zhu Rongji: reformer who led China’s economic transformation through ‘minefield or abyss’",
+      "word_count": 2067,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3363913/11-key-achievements-chinas-iron-premier-zhu-rongji-his-own-words",
+      "title": "The 11 key achievements of China’s ‘iron premier’ Zhu Rongji – in his own words",
+      "word_count": 1717,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/culture/article/3361183/vietnamese-refugee-returns-hong-kong-island-where-echoes-lost-childhood-remain",
+      "title": "A Vietnamese refugee returns to the Hong Kong island where echoes of a lost childhood remain",
+      "word_count": 1967,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/culture/article/3359590/masters-hong-kongs-kung-fu-cuisine-struggle-save-cantonese-classics",
+      "title": "Masters of Hong Kong’s ‘kung fu’ cuisine on the struggle to save Cantonese classics",
+      "word_count": 2336,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/culture/article/3360742/human-faces-chinas-belt-and-road-strategy-through-liu-heung-shings-lens",
+      "title": "The human faces of China’s belt and road strategy, through Liu Heung-shing’s lens",
+      "word_count": 1718,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/culture/article/3360883/chinas-survival-strategies-written-flavours",
+      "title": "China’s survival strategies written in flavours",
+      "word_count": 1473,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/culture/article/3361248/mystery-one-mans-fortress-longgang",
+      "title": "The mystery of one man’s fortress in Longgang",
+      "word_count": 1802,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/design-interiors/article/3361230/only-hangzhou-hang-lungs-new-westlake-66-complex-blends-hi-tech-and-history",
+      "title": "Only in Hangzhou: Hang Lung’s new Westlake 66 complex blends hi-tech and history",
+      "word_count": 1305,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3361633/fields-medal-win-wang-hong-deng-yu-are-first-chinese-nationals-score-top-maths-honour",
+      "title": "Fields Medal win: Wang Hong, Deng Yu are first Chinese nationals to score top maths honour",
+      "word_count": 1261,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/article/3361843/how-americas-250-year-china-dream-became-its-greatest-strategic-challenge",
+      "title": "How America’s 250-year China dream became its greatest strategic challenge",
+      "word_count": 2295,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3358765/how-traditional-chinese-medicine-found-its-way-fine-dining-and-bar-menus-hong-kong",
+      "title": "How traditional Chinese medicine found its way onto fine-dining and bar menus in Hong Kong",
+      "word_count": 1385,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3369686/zheng-yongnian-china-us-realism-and-battling-upper-hand-next-summit",
+      "title": "Zheng Yongnian on China-US realism and battling for the upper hand before the next summit",
+      "word_count": 4231,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3357816/nie-huihua-non-westernness-chinese-government-and-challenge-innovation",
+      "title": "Nie Huihua on the non-Westernness of Chinese government and the challenge to innovation",
+      "word_count": 3607,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3352022/bai-chongen-chinas-new-economic-paradigm-and-closing-us-tech-gap",
+      "title": "Bai Chongen on China’s new economic paradigm and closing the US tech gap",
+      "word_count": 3801,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3362035/philippines-marcos-uses-national-address-promise-relief-funding-questions-loom",
+      "title": "Philippines’ Marcos uses national address to promise relief, but funding questions loom",
+      "word_count": 1281,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3361943/north-korea-sending-30000-troops-russia-win-win-analysts",
+      "title": "North Korea sending 30,000 troops to Russia is a ‘win-win’: analysts",
+      "word_count": 1139,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/opinion/article/3361816/southeast-asia-must-embrace-reforms-china-plus-one-succeed",
+      "title": "Southeast Asia must embrace reforms for ‘China plus one’ to succeed",
+      "word_count": 1125,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3361764/indonesias-bali-financial-hub-matter-survival-economic-tsar",
+      "title": "Indonesia’s Bali financial hub ‘a matter of survival’: economic tsar",
+      "word_count": 1476,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3360977/asias-ai-boom-has-dirty-secret-coal-powers-it",
+      "title": "Asia’s AI boom has a dirty secret: the coal that powers it",
+      "word_count": 1343,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3360150/southeast-asias-scammers-new-disguise-your-leaders-face",
+      "title": "Southeast Asian scammers’ new disguise: your leader’s face",
+      "word_count": 1758,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3361241/why-singapore-pm-wong-moved-swiftly-faishal-ibrahims-resignation",
+      "title": "Why Singapore PM Wong moved swiftly on Faishal Ibrahim’s resignation",
+      "word_count": 1157,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3361278/indonesias-island-paradise-slavery-remains-daily-reality",
+      "title": "In Indonesia’s island paradise, slavery remains a daily reality",
+      "word_count": 1645,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/people/article/3361502/disbelief-shock-singapore-pm-faishals-inappropriate-messages-woman",
+      "title": "‘Disbelief, shock’: Singapore PM on Faishal’s inappropriate messages with woman",
+      "word_count": 1244,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/opinion/article/3361896/west-should-stop-blaming-china-its-economic-woes",
+      "title": "The West should stop blaming China for its economic woes",
+      "word_count": 1091,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/opinion/article/3361853/judges-actions-could-harm-public-confidence-hong-kongs-system-justice",
+      "title": "Judge’s actions could harm public confidence in Hong Kong’s system of justice",
+      "word_count": 1068,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/opinion/article/3361790/cambodias-war-scammers-needs-blueprint-built-last",
+      "title": "Cambodia’s war on scammers needs a blueprint built to last",
+      "word_count": 1045,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3361690/nobel-laureate-simon-johnson-ai-race-and-chinas-over-automation-problem",
+      "title": "Nobel laureate Simon Johnson on the AI race and China’s ‘over-automation’ problem",
+      "word_count": 3178,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/policy/article/3361779/investment-chinese-characteristics-how-beijings-money-reshaping-tech-ventures",
+      "title": "Investment with Chinese characteristics: how Beijing’s money is reshaping tech ventures",
+      "word_count": 1848,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3362032/chinese-ai-developers-may-shift-paid-weights-commercial-licensing-goldman-sachs",
+      "title": "Chinese AI developers may shift to ‘paid weights’ commercial licensing: Goldman Sachs",
+      "word_count": 1096,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3361752/apples-biggest-ever-leak-happened-india-will-firms-rethink-their-china-relocations",
+      "title": "Apple’s biggest-ever leak happened in India. Will firms rethink their China relocations?",
+      "word_count": 1382,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3360956/chinas-tech-giants-fuel-rise-ai-tokens-new-corporate-currency",
+      "title": "China’s tech giants fuel the rise of AI tokens as a new corporate currency",
+      "word_count": 1812,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/article/3358925/great-ai-reckoning-how-china-flipping-script-us-new-industrial-revolution",
+      "title": "The great AI reckoning: how China is flipping the script on US’ new industrial revolution",
+      "word_count": 1988,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3358519/chinas-tech-firms-adapt-ai-era-workers-worry-theyll-be-optimised-out-job",
+      "title": "As China’s tech firms adapt to AI era, workers worry they’ll be ‘optimised’ out of a job",
+      "word_count": 2082,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
