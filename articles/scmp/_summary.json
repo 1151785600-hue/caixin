@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-11 06:28:52",
+  "ts": "2026-12-11 07:58:35",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/politics/article/3377628/over-100000-northern-china-left-cold-hasty-energy-switch",
-      "title": "Over 100,000 in northern China left in the cold by hasty energy switch",
-      "word_count": 1015,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3377462/no-bases-no-pacts-japans-quiet-pacific-defence-bid",
-      "title": "No bases, no pacts? Japan’s quiet Pacific defence bid",
-      "word_count": 1014,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
