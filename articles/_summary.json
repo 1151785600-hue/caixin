@@ -1,17 +1,6 @@
 {
-  "ts": "2026-12-11 05:12:20",
+  "ts": "2026-12-11 07:21:23",
   "v": "8.4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.caixinglobal.com/2026-12-11/china-executes-former-nanjing-official-for-taking-330-million-in-bribes-102514224.html",
-      "title": "China Executes Former Nanjing Official for Taking $330 Million in Bribes",
-      "word_count": 403
-    },
-    {
-      "url": "https://www.caixinglobal.com/2026-12-11/chinese-provinces-push-medical-ai-into-hospitals-and-rural-clinics-102514218.html",
-      "title": "Chinese Provinces Push Medical AI Into Hospitals and Rural Clinics",
-      "word_count": 744
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
