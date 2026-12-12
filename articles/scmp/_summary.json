@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-12 19:07:34",
+  "ts": "2026-12-12 22:57:23",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy",
+      "title": "Why G20 meeting with Xi could give weakened Trump a chance to cement his China legacy",
+      "word_count": 1753,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
