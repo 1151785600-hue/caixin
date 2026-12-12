@@ -1,12 +1,26 @@
 {
-  "ts": "2026-12-12 02:55:18",
+  "ts": "2026-12-12 06:26:21",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 3,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3377704/reporters-notebook-what-i-learned-about-chinas-military-zhuhai-air-show",
-      "title": "Reporter’s notebook: what I learned about China’s military at Zhuhai air show",
-      "word_count": 1303,
+      "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
+      "title": "China’s interest in trimaran warships deepens as satellite spots new vessel",
+      "word_count": 1012,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377820/removal-pro-israel-military-tech-clauses-us-bill-signals-midterms-impact",
+      "title": "Removal of pro-Israel military tech clauses in US bill signals midterms’ impact",
+      "word_count": 1186,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers",
+      "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
+      "word_count": 1043,
       "quality": "fulltext",
       "is_premium": false
     }
