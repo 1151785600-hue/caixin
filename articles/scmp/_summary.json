@@ -1,12 +1,33 @@
 {
-  "ts": "2026-12-12 08:06:21",
+  "ts": "2026-12-12 15:24:44",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 4,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
-      "title": "Why Niger is targeting China’s CNPC with sanctions in US$5 billion oil stand-off",
-      "word_count": 1023,
+      "url": "https://www.scmp.com/news/china/article/3377811/wake-jacky-liang-jiecais-death-abroad-enping-emigrants-demand-rights",
+      "title": "In wake of Jacky Liang Jiecai’s death abroad, Enping emigrants demand rights",
+      "word_count": 1030,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami",
+      "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+      "word_count": 1687,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377732/malaysias-oil-rich-sarawak-votes-ruling-coalition-eyes-another-landslide",
+      "title": "Malaysia’s Sarawak election: ruling coalition strolls to landslide",
+      "word_count": 1067,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3377763/5-ways-enter-china-without-visa-land-sea-or-air",
+      "title": "5 ways to enter China without a visa – by land, sea or air",
+      "word_count": 1344,
       "quality": "fulltext",
       "is_premium": false
     }
