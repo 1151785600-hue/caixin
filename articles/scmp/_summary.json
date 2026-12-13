@@ -1,13 +1,20 @@
 {
-  "ts": "2026-12-13 18:41:18",
+  "ts": "2026-12-13 22:40:29",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
-      "title": "What to expect when Xi Jinping and Donald Trump meet for a fourth time in 2026",
-      "word_count": 1508,
+      "url": "https://www.scmp.com/news/china/article/3377876/historian-alan-macfarlane-why-26-million-young-chinese-ask-him-life-and-ai-advice",
+      "title": "Historian Alan Macfarlane on why 2.6 million young Chinese ask him for life and AI advice",
+      "word_count": 4092,
       "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377919/us-china-trade-breakthrough-unlikely-g20-meeting-between-xi-and-trump-companies-say",
+      "title": "US-China trade breakthrough ‘unlikely’ at G20 meeting between Xi and Trump, companies say",
+      "word_count": 1123,
+      "quality": "fulltext",
       "is_premium": false
     }
   ]
