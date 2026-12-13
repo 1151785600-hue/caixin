@@ -1,28 +1,6 @@
 {
-  "ts": "2026-12-13 05:07:38",
+  "ts": "2026-12-13 06:18:36",
   "v": "scmp_v4",
-  "new_count": 3,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell",
-      "title": "How many victims? Most Hong Kong firms that report data breaches won’t tell",
-      "word_count": 1160,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3377781/guns-over-gaza-why-indias-political-elite-need-israel",
-      "title": "Guns over Gaza? Why India’s political elite need Israel",
-      "word_count": 1041,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3377824/what-quads-maritime-drill-under-its-banner-means-asia-pacific-security",
-      "title": "What Quad’s maritime drill under its banner means for Asia-Pacific security",
-      "word_count": 1120,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
