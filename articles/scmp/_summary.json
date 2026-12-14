@@ -1,12 +1,26 @@
 {
-  "ts": "2026-12-14 06:14:54",
+  "ts": "2026-12-14 15:20:00",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 3,
   "articles": [
     {
-      "url": "https://www.scmp.com/week-asia/politics/article/3377951/how-north-koreas-warning-japan-hands-seoul-new-leverage-trump-talks",
-      "title": "How North Korea’s warning to Japan hands Seoul new leverage for Trump talks",
-      "word_count": 1244,
+      "url": "https://www.scmp.com/news/china/science/article/3378020/defence-civilian-research-more-names-vanish-chinas-top-academys-list",
+      "title": "From defence to civilian research, more names vanish from China’s top academy list",
+      "word_count": 1149,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami",
+      "title": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
+      "word_count": 1324,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377996/indonesia-dangles-mystery-us200-billion-rare-earths-find-pitch-washington",
+      "title": "Indonesia dangles mystery US$200 billion rare earths find in pitch to Washington",
+      "word_count": 1050,
       "quality": "fulltext",
       "is_premium": false
     }
