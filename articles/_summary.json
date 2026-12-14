@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-14 05:21:39",
+  "ts": "2026-12-14 12:12:22",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-14/cover-story-hong-kong-cyberattacks-show-how-ai-has-lowered-the-bar-for-hackers-102515259.html",
+      "title": "Cover Story: Hong Kong Cyberattacks Show How AI Has Lowered the Bar for Hackers",
+      "word_count": 873
+    }
+  ]
 }
