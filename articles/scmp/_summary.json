@@ -1,20 +1,13 @@
 {
-  "ts": "2026-12-14 04:17:30",
+  "ts": "2026-12-14 06:14:54",
   "v": "scmp_v4",
-  "new_count": 2,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/science/article/3377717/us-and-developed-countries-owe-china-us25-trillion-climate-debt-finds-study",
-      "title": "US and developed countries owe China up to US$25 trillion in ‘climate debt’, finds study",
-      "word_count": 1079,
+      "url": "https://www.scmp.com/week-asia/politics/article/3377951/how-north-koreas-warning-japan-hands-seoul-new-leverage-trump-talks",
+      "title": "How North Korea’s warning to Japan hands Seoul new leverage for Trump talks",
+      "word_count": 1244,
       "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/tech/tech-trends/article/3377814/how-chinese-firms-breathed-life-dancing-robots-will-they-ever-outperform-humans",
-      "title": "How Chinese firms breathed life into dancing robots: will they ever outperform humans?",
-      "word_count": 1539,
-      "quality": "fulltext_deep",
       "is_premium": false
     }
   ]
