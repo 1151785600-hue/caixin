@@ -1,13 +1,20 @@
 {
-  "ts": "2026-12-15 20:02:10",
+  "ts": "2026-12-15 23:56:58",
   "v": "scmp_v4",
-  "new_count": 1,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/magazines/post-magazine/books/article/3146697/coolies-then-still-coolies-now-professor-seeking",
-      "title": "‘Coolies’ then, still ‘coolies’ now: professor seeking to rehabilitate 19th century migrants from China notes how little some white views of Chinese have changed",
-      "word_count": 1051,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+      "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
+      "word_count": 1297,
       "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
+      "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
+      "word_count": 1805,
+      "quality": "fulltext_deep",
       "is_premium": false
     }
   ]
