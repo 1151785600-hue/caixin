@@ -1,6 +1,301 @@
 {
-  "ts": "2026-12-14 20:14:28",
+  "ts": "2026-12-15 03:18:26",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 42,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378072/us4000-dress-opened-g20-miami-and-ones-who-didnt-bother",
+      "title": "The US$4,000 dress that opened G20 Miami – and the ones who didn’t bother",
+      "word_count": 1194,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3378020/defence-civilian-research-more-names-vanish-chinas-top-academys-list",
+      "title": "From defence to civilian research, more names vanish from China’s top academy list",
+      "word_count": 1149,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3377717/us-and-developed-countries-owe-china-us25-trillion-climate-debt-finds-study",
+      "title": "US and developed countries owe China up to US$25 trillion in ‘climate debt’: study",
+      "word_count": 1027,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/wellness/article/3376847/healthspan-vs-lifespan-new-science-healthy-ageing",
+      "title": "Healthspan vs lifespan: the new science of healthy ageing",
+      "word_count": 1492,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/native/topics/new-digital-currency/article/3376690/hsbc-brings-digital-currency-masses-hong-kongs-first-bank-issued-stablecoin",
+      "title": "HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin",
+      "word_count": 3361,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/wellness/article/3375644/okinawas-fabled-blue-zone-longevity-legacy-fades-21st-century-habits-take-their-toll",
+      "title": "Okinawa’s fabled ‘blue-zone’ longevity legacy fades as 21st century habits take their toll",
+      "word_count": 3334,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/travel/article/3375440/balis-fitness-boom-surfing-and-parties-mega-gym-mania-and-wild-workouts",
+      "title": "Bali’s fitness boom: from surfing and parties to mega-gym mania and wild workouts",
+      "word_count": 1565,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
+      "title": "What to expect when Xi Jinping and Donald Trump meet for a fourth time in 2026",
+      "word_count": 1508,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/sport/hong-kong/article/3376958/record-backing-sports-events-hong-kong-not-diluting-quality-says-m-mark-chief",
+      "title": "Record backing for sports events in Hong Kong not diluting quality, M Mark chief says",
+      "word_count": 1196,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3317901/southern-turkeys-hatay-cuisine-how-mediterranean-hub-silk-road-gave-birth-600-dishes",
+      "title": "Southern Turkey’s Hatay cuisine: how a Mediterranean hub on the Silk Road gave birth to 600 dishes",
+      "word_count": 1244,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3369211/hong-kong-guangdong-exploring-rich-tapestry-cantonese-culinary-traditions",
+      "title": "From Hong Kong to Guangdong, exploring the rich tapestry of Cantonese culinary traditions",
+      "word_count": 1308,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3375834/hangzhous-culinary-revolution-food-desert-tech-boom-and-michelin-stars",
+      "title": "Hangzhou’s culinary revolution, from ‘food desert’ to a tech boom and Michelin stars",
+      "word_count": 1582,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3370823/susan-thornton-us-china-ties-post-midterms-and-averting-new-balloon-crisis",
+      "title": "Susan Thornton on US-China ties, post-midterms and averting a new balloon crisis",
+      "word_count": 4541,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3360243/wu-shicun-why-beijing-will-not-rule-out-scarborough-shoal-construction",
+      "title": "Wu Shicun on why Beijing will not rule out Scarborough Shoal construction",
+      "word_count": 5027,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3339480/zheng-yongnian-trump-venezuela-and-why-china-doesnt-want-separate-kitchen",
+      "title": "Zheng Yongnian on Trump, Venezuela and why China doesn’t want ‘a separate kitchen’",
+      "word_count": 4464,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/global-economy/article/3329426/liu-qian-chinese-innovation-us-rivalry-and-women-holding-half-sky",
+      "title": "Liu Qian on Chinese innovation, the US rivalry and women holding up half the sky",
+      "word_count": 3764,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3327746/fuchsia-dunlop-tells-how-she-fell-chinas-cuisine-and-names-her-perfect-dish",
+      "title": "Fuchsia Dunlop tells how she fell for China’s cuisine and names her perfect dish",
+      "word_count": 3752,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3321056/80-years-wwii-chinas-interests-lie-peaceful-asia-pacific-rana-mitter",
+      "title": "80 years on from WWII, China’s interests lie in peaceful Asia-Pacific: Rana Mitter",
+      "word_count": 4368,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell",
+      "title": "How many victims? Most Hong Kong firms that report data breaches won’t tell",
+      "word_count": 1161,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377996/indonesia-dangles-mystery-us200-billion-rare-earths-find-pitch-washington",
+      "title": "Indonesia dangles mystery US$200 billion rare earths find in pitch to Washington",
+      "word_count": 1050,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3378074/how-much-extra-will-tourists-pay-japan-kyotos-bus-fare-hike-tests-limits",
+      "title": "How much extra will tourists pay in Japan? Kyoto’s bus fare hike tests limits",
+      "word_count": 1068,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377951/how-north-koreas-warning-japan-hands-seoul-new-leverage-trump-talks",
+      "title": "How North Korea’s warning to Japan hands Seoul new leverage for Trump talks",
+      "word_count": 1244,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377824/what-quads-maritime-drill-under-its-banner-means-asia-pacific-security",
+      "title": "What Quad’s maritime drill under its banner means for Asia-Pacific security",
+      "word_count": 1118,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377732/malaysias-oil-rich-sarawak-votes-ruling-coalition-eyes-another-landslide",
+      "title": "Malaysia’s Sarawak election: ruling coalition strolls to landslide",
+      "word_count": 1054,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3377780/playtimes-over-adult-money-fuels-singapores-pokemon-boom",
+      "title": "Playtime’s over: adult money fuels Singapore’s Pokemon boom",
+      "word_count": 2282,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3377781/guns-over-gaza-why-indias-political-elite-need-israel",
+      "title": "Guns over Gaza? Why India’s political elite need Israel",
+      "word_count": 1041,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/people/article/3377765/bound-southeast-asians-fighting-and-dying-russia",
+      "title": "Bound: the Southeast Asians fighting and dying for Russia",
+      "word_count": 2604,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3376885/dirty-business-how-thailand-became-e-waste-dumping-ground",
+      "title": "Dirty business: how Thailand became an e-waste dumping ground",
+      "word_count": 2204,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3376067/myanmars-asean-exit-talk-pariah-pushes-back",
+      "title": "Myanmar’s Asean exit talk: a pariah pushes back",
+      "word_count": 1978,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/people/article/3375235/marcos-jnr-promised-new-philippines-what-happened",
+      "title": "Marcos Jnr promised a ‘new Philippines’. What happened?",
+      "word_count": 2199,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3377501/beyond-elon-musk-southeast-asias-luxury-island-boom-stirs-development-debate",
+      "title": "Beyond Elon Musk: Southeast Asia’s luxury island boom stirs development debate",
+      "word_count": 1571,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3378037/how-zhuhai-air-show-revealed-chinas-tech-prowess-and-economic-divides",
+      "title": "How the Zhuhai air show revealed China’s tech prowess – and economic divides",
+      "word_count": 1020,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3377035/fall-aristocrats-how-surging-supply-sank-chinas-luxury-fruit-prices",
+      "title": "Fall of the ‘aristocrats’: how surging supply sank China’s luxury fruit prices",
+      "word_count": 1037,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3377763/5-ways-enter-china-without-visa-land-sea-or-air",
+      "title": "5 ways to enter China without a visa – by land, sea or air",
+      "word_count": 1344,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/business/companies/article/3377816/can-hongkong-lands-us1-billion-landmark-overhaul-defend-its-central-rental-empire",
+      "title": "Can Hongkong Land’s US$1 billion Landmark overhaul defend its Central rental empire?",
+      "word_count": 1070,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami",
+      "title": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
+      "word_count": 1324,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377814/how-chinese-firms-breathed-life-dancing-robots-will-they-ever-outperform-humans",
+      "title": "How Chinese firms breathed life into dancing robots: will they ever outperform humans?",
+      "word_count": 1539,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers",
+      "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
+      "word_count": 1043,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+      "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
+      "word_count": 1398,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3375363/chinas-memory-chipmakers-are-catching-industry-leaders-what-happens-when-they-do",
+      "title": "China’s memory chipmakers are catching up to industry leaders. What happens when they do?",
+      "word_count": 1046,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3374765/shenzhen-once-fishing-village-now-chinas-robot-valley-takes-apec-stage",
+      "title": "Shenzhen – once a fishing village, now China’s ‘Robot Valley’ – takes the Apec stage",
+      "word_count": 2002,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3373746/chinas-tech-funding-divide-faces-test-fears-ai-bubble-rattle-markets",
+      "title": "China’s tech funding divide faces test as fears of an AI bubble rattle markets",
+      "word_count": 1845,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
