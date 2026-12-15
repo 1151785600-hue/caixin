@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-15 10:41:10",
+  "ts": "2026-12-15 12:32:01",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378185/dual-citizenship-push-indonesia-stirs-hope-and-mixed-signals",
-      "title": "Dual citizenship push in Indonesia stirs hope and mixed signals",
-      "word_count": 1007,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch",
-      "title": "An hour after Trump’s tariff boast, Singapore’s Wong makes his Asean pitch",
-      "word_count": 1270,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
