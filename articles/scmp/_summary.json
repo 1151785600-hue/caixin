@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-15 12:32:01",
+  "ts": "2026-12-15 20:02:10",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/magazines/post-magazine/books/article/3146697/coolies-then-still-coolies-now-professor-seeking",
+      "title": "‘Coolies’ then, still ‘coolies’ now: professor seeking to rehabilitate 19th century migrants from China notes how little some white views of Chinese have changed",
+      "word_count": 1051,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
