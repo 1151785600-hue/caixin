@@ -1,26 +1,19 @@
 {
-  "ts": "2026-12-15 07:07:43",
+  "ts": "2026-12-15 10:41:10",
   "v": "scmp_v4",
-  "new_count": 3,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3378132/south-koreas-nuclear-submarine-plans-could-benefit-aukus-think-tank",
-      "title": "South Korea’s nuclear submarine plans could benefit Aukus: think tank",
-      "word_count": 1166,
+      "url": "https://www.scmp.com/week-asia/politics/article/3378185/dual-citizenship-push-indonesia-stirs-hope-and-mixed-signals",
+      "title": "Dual citizenship push in Indonesia stirs hope and mixed signals",
+      "word_count": 1007,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3334085/where-enjoy-next-level-christmas-dinner-hong-kong-festive-season",
-      "title": "Where to enjoy a next-level Christmas dinner in Hong Kong this festive season",
-      "word_count": 1520,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
-      "title": "What Vietnam’s US trade deal leaves unresolved after G20 signing",
-      "word_count": 1072,
+      "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch",
+      "title": "An hour after Trump’s tariff boast, Singapore’s Wong makes his Asean pitch",
+      "word_count": 1270,
       "quality": "fulltext",
       "is_premium": false
     }
