@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-15 09:24:36",
+  "ts": "2026-12-15 11:44:36",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-11/chart-of-the-day-chinas-car-exports-top-10-million-for-first-time-102514238.html",
+      "title": "Chart of the Day: China’s Yearly Car Exports Top 10 Million for First Time",
+      "word_count": 423
+    }
+  ]
 }
