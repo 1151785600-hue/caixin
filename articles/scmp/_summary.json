@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-16 07:39:00",
+  "ts": "2026-12-16 12:06:55",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3378332/global-south-voice-fades-g20-summit-us-focus-energy-trade",
+      "title": "Global South voice fades at G20 summit with US focus on energy, trade",
+      "word_count": 1044,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
