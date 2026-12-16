@@ -1,6 +1,21 @@
 {
-  "ts": "2026-12-16 04:33:48",
+  "ts": "2026-12-16 06:24:32",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 2,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/week-asia/economics/article/3378263/can-indian-missiles-find-buyers-french-fighter-jets",
+      "title": "Can Indian missiles find buyers via French fighter jets?",
+      "word_count": 1010,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3378251/israels-new-government-softens-tone-keeps-old-red-lines",
+      "title": "Israel’s new government softens tone, keeps old red lines",
+      "word_count": 1235,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
