@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-16 20:44:20",
+  "ts": "2026-12-16 22:25:32",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-15/in-depth-chinas-solar-industry-has-hit-bottom-but-climbing-out-will-take-time-102515618.html",
+      "title": "In Depth: China’s Solar Industry Has Hit Bottom, but Climbing Out Will Take Time",
+      "word_count": 626
+    }
+  ]
 }
