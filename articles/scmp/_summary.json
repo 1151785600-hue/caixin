@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-16 21:36:14",
+  "ts": "2026-12-16 22:58:03",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3378308/reunified-taiwan-could-keep-its-electoral-practices-mainland-academics-suggest",
+      "title": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
+      "word_count": 1337,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
