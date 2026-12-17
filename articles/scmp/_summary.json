@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-17 18:15:42",
+  "ts": "2026-12-17 20:24:52",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/postmag/article/3377166/14-hong-kong-gift-ideas-capture-soul-city",
+      "title": "14 Hong Kong gift ideas that capture the soul of the city",
+      "word_count": 1517,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
