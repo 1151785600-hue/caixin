@@ -1,33 +1,12 @@
 {
-  "ts": "2026-12-17 10:42:18",
+  "ts": "2026-12-17 14:00:57",
   "v": "scmp_v4",
-  "new_count": 4,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
-      "title": "US bid to deny Beijing an element of surprise in Taiwan conflict stalls in Congress",
-      "word_count": 1225,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/economics/article/3378475/can-airasia-cut-flights-even-malaysia-targets-higher-tourism-arrivals",
-      "title": "Can AirAsia cut flights even as Malaysia targets higher tourism arrivals?",
-      "word_count": 1067,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378479/drones-vs-depth-why-philippines-submarine-plan-could-become-cost-trap",
-      "title": "Drones vs depth: why the Philippines’ submarine plan could become a ‘cost-trap’",
-      "word_count": 1183,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3378451/nepal-bets-green-mountain-ai-hubs-right-beside-unstable-glacial-lakes",
-      "title": "Nepal bets on ‘green’ mountain AI hubs – right beside unstable glacial lakes",
-      "word_count": 1438,
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+      "title": "Philippines’ Sara Duterte ousted in impeachment vote, ending 2028 presidential bid",
+      "word_count": 1418,
       "quality": "fulltext",
       "is_premium": false
     }
