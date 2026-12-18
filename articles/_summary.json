@@ -1,6 +1,17 @@
 {
-  "ts": "2026-12-17 19:26:35",
+  "ts": "2026-12-18 03:46:59",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 2,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-18/analysis-chinas-lgfvs-still-turn-to-residents-for-high-cost-funding-102516627.html",
+      "title": "Analysis: China’s LGFVs Still Turn to Residents for High-Cost Funding",
+      "word_count": 698
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-16/chinas-local-state-firms-delay-bond-sales-as-huafa-debt-worries-spread-102515834.html",
+      "title": "In Depth: China’s Local State Firms Delay Bond Sales as Huafa Debt Worries Spread",
+      "word_count": 1007
+    }
+  ]
 }
