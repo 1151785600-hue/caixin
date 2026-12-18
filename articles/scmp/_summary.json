@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-18 10:12:27",
+  "ts": "2026-12-18 13:41:27",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3375465/was-women-only-bar-always-destined-fail-new-bar-camillo-replaces-xx-hong-kong",
-      "title": "Was this women-only bar always destined to fail? The new Bar Camillo replaces XX in Hong Kong",
-      "word_count": 1513,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3378601/philippines-races-solve-mass-sea-turtle-deaths-clues-fade",
-      "title": "Philippines races to solve mass sea turtle deaths before clues fade",
-      "word_count": 1203,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
