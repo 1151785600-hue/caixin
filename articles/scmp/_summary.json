@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-18 18:00:22",
+  "ts": "2026-12-18 20:25:38",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3377894/zhuhai-air-show-what-did-world-make-chinas-latest-military-technology",
+      "title": "Zhuhai air show: what did the world make of China’s latest military technology?",
+      "word_count": 1364,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
