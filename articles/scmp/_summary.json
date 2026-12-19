@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-19 17:29:46",
+  "ts": "2026-12-19 19:39:12",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/postmag/passions/article/3377150/beyond-brand-jimmy-choo-his-career-craftsmanship-and-passing-his-skills",
+      "title": "Beyond the brand: Jimmy Choo on his career, craftsmanship and passing on his skills",
+      "word_count": 1733,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
