@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-19 12:59:01",
+  "ts": "2026-12-19 15:13:25",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
+      "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
+      "word_count": 1099,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
