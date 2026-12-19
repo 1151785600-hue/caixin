@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-19 09:45:46",
+  "ts": "2026-12-19 12:59:01",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378694/why-turkey-and-central-asia-are-joining-us-backed-route-around-russia-and-iran",
-      "title": "Why Turkey and Central Asia are joining a US-backed route around Russia and Iran",
-      "word_count": 1070,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
