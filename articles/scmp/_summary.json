@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-20 09:50:33",
+  "ts": "2026-12-20 13:05:50",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/politics/article/3378441/china-widens-science-corruption-net-civilian-researchers-so-who-next",
-      "title": "China widens science corruption net to civilian researchers. So who is next?",
-      "word_count": 2025,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
