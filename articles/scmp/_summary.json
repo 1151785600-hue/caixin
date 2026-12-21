@@ -1,33 +1,19 @@
 {
-  "ts": "2026-12-21 11:23:41",
+  "ts": "2026-12-21 16:42:21",
   "v": "scmp_v4",
-  "new_count": 4,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3378872/mystery-chinese-jet-fuels-speculation-over-vertical-landing-stealth-fighter",
-      "title": "Mystery Chinese jet fuels speculation over vertical-landing stealth fighter",
-      "word_count": 1127,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
+      "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
+      "word_count": 1112,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
-      "title": "Malaysia’s Anwar picks Umno’s Khaled to replace Zahid as deputy after BN walkout",
-      "word_count": 1018,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
-      "title": "Singapore widens Megaspeed probe as minister flags damage to business reputation",
-      "word_count": 1125,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378830/what-viral-protest-over-papua-postings-reveals-about-indonesias-military",
-      "title": "What a viral protest over Papua postings reveals about Indonesia’s military",
-      "word_count": 1176,
+      "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
+      "title": "Why Marcos picked comedian-turned-deal maker Sotto as Philippine VP",
+      "word_count": 1272,
       "quality": "fulltext",
       "is_premium": false
     }
