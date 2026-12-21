@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-21 14:19:54",
+  "ts": "2026-12-21 18:37:10",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-21/cover-story-chinas-ai-industry-races-to-rebuild-its-chip-supply-chain-102517386.html",
+      "title": "Cover Story: China’s AI Industry Races to Rebuild Its Chip Supply Chain",
+      "word_count": 776
+    }
+  ]
 }
