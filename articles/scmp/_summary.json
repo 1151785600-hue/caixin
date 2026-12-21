@@ -1,6 +1,231 @@
 {
-  "ts": "2026-12-20 19:52:51",
+  "ts": "2026-12-21 06:57:23",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 32,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+      "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
+      "word_count": 1225,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/science/article/3378431/artur-ekert-ai-encryption-and-why-quantum-computers-are-so-hard-build",
+      "title": "Artur Ekert on AI, encryption and why quantum computers are so hard to build",
+      "word_count": 3335,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3378441/china-widens-science-corruption-net-civilian-researchers-so-who-next",
+      "title": "China widens science corruption net to civilian researchers. So who is next?",
+      "word_count": 2025,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
+      "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
+      "word_count": 1099,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+      "title": "How Hong Kong can play a vital role in China’s reunification project",
+      "word_count": 1043,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/wellness/article/3376847/healthspan-vs-lifespan-new-science-healthy-ageing",
+      "title": "Healthspan vs lifespan: the new science of healthy ageing",
+      "word_count": 1492,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/passions/article/3377150/beyond-brand-jimmy-choo-his-career-craftsmanship-and-passing-his-skills",
+      "title": "Beyond the brand: Jimmy Choo on his career, craftsmanship and passing on his skills",
+      "word_count": 1733,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/article/3377166/14-hong-kong-gift-ideas-capture-soul-city",
+      "title": "14 Hong Kong gift ideas that capture the soul of the city",
+      "word_count": 1517,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/postmag/travel/article/3309493/how-drug-smuggler-and-his-mysterious-death-put-siargao-surfing-map",
+      "title": "How a drug smuggler and his mysterious death put Siargao surfing on the map",
+      "word_count": 3743,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
+      "title": "Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head",
+      "word_count": 1138,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3375465/was-women-only-bar-always-destined-fail-new-bar-camillo-replaces-xx-hong-kong",
+      "title": "Was this women-only bar always destined to fail? The new Bar Camillo replaces XX in Hong Kong",
+      "word_count": 1513,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3334085/where-enjoy-next-level-christmas-dinner-hong-kong-festive-season",
+      "title": "Where to enjoy a next-level Christmas dinner in Hong Kong this festive season",
+      "word_count": 1520,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3370823/susan-thornton-us-china-ties-post-midterms-and-averting-new-balloon-crisis",
+      "title": "Susan Thornton on US-China ties, post-midterms and averting a new balloon crisis",
+      "word_count": 4541,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3360243/wu-shicun-why-beijing-will-not-rule-out-scarborough-shoal-construction",
+      "title": "Wu Shicun on why Beijing will not rule out Scarborough Shoal construction",
+      "word_count": 5027,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3339480/zheng-yongnian-trump-venezuela-and-why-china-doesnt-want-separate-kitchen",
+      "title": "Zheng Yongnian on Trump, Venezuela and why China doesn’t want ‘a separate kitchen’",
+      "word_count": 4464,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/global-economy/article/3329426/liu-qian-chinese-innovation-us-rivalry-and-women-holding-half-sky",
+      "title": "Liu Qian on Chinese innovation, the US rivalry and women holding up half the sky",
+      "word_count": 3764,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/politics/article/3327746/fuchsia-dunlop-tells-how-she-fell-chinas-cuisine-and-names-her-perfect-dish",
+      "title": "Fuchsia Dunlop tells how she fell for China’s cuisine and names her perfect dish",
+      "word_count": 3752,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3321056/80-years-wwii-chinas-interests-lie-peaceful-asia-pacific-rana-mitter",
+      "title": "80 years on from WWII, China’s interests lie in peaceful Asia-Pacific: Rana Mitter",
+      "word_count": 4368,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3378820/south-korea-weathers-trumps-troop-pullout-threat-now",
+      "title": "South Korea weathers Trump’s troop pullout threat – for now",
+      "word_count": 1307,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378633/south-koreas-children-are-turning-ai-life-advice-can-it-be-trusted",
+      "title": "South Korea’s children are turning to AI for life advice. Can it be trusted?",
+      "word_count": 1301,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots",
+      "title": "Indonesia’s new vice-president chases trust in Papua after deadly riots",
+      "word_count": 1369,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end",
+      "title": "Southeast Asia’s haze isn’t inevitable. So why won’t it end?",
+      "word_count": 2045,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3378601/philippines-races-solve-mass-sea-turtle-deaths-clues-fade",
+      "title": "Philippines races to solve mass sea turtle deaths before clues fade",
+      "word_count": 1203,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/people/article/3377765/bound-southeast-asians-fighting-and-dying-russia",
+      "title": "Bound: the Southeast Asians fighting and dying for Russia",
+      "word_count": 2604,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3376885/dirty-business-how-thailand-became-e-waste-dumping-ground",
+      "title": "Dirty business: how Thailand became an e-waste dumping ground",
+      "word_count": 2204,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3376067/myanmars-asean-exit-talk-pariah-pushes-back",
+      "title": "Myanmar’s Asean exit talk: a pariah pushes back",
+      "word_count": 1978,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
+      "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
+      "word_count": 1541,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
+      "title": "Will safety concerns and subsidy cutbacks clip the wings of China’s drone makers?",
+      "word_count": 1537,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+      "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
+      "word_count": 1398,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3375363/chinas-memory-chipmakers-are-catching-industry-leaders-what-happens-when-they-do",
+      "title": "China’s memory chipmakers are catching up to industry leaders. What happens when they do?",
+      "word_count": 1046,
+      "quality": "fulltext",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3374765/shenzhen-once-fishing-village-now-chinas-robot-valley-takes-apec-stage",
+      "title": "Shenzhen – once a fishing village, now China’s ‘Robot Valley’ – takes the Apec stage",
+      "word_count": 2002,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-trends/article/3373746/chinas-tech-funding-divide-faces-test-fears-ai-bubble-rattle-markets",
+      "title": "China’s tech funding divide faces test as fears of an AI bubble rattle markets",
+      "word_count": 1845,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
