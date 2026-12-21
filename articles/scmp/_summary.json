@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-21 16:42:21",
+  "ts": "2026-12-21 19:33:48",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
-      "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
-      "word_count": 1112,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
-      "title": "Why Marcos picked comedian-turned-deal maker Sotto as Philippine VP",
-      "word_count": 1272,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
