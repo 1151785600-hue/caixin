@@ -1,19 +1,12 @@
 {
-  "ts": "2026-12-21 21:35:22",
+  "ts": "2026-12-21 22:53:45",
   "v": "scmp_v4",
-  "new_count": 2,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378905/us-senate-fails-pass-defence-policy-budget-set-break-65-year-streak",
-      "title": "US Senate fails to pass defence policy budget, set to break 65-year streak",
-      "word_count": 1223,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378903/how-do-us-china-ai-tech-paths-differ-and-what-does-future-hold-humanity",
-      "title": "How do US-China AI tech paths differ and what does the future hold for humanity?",
-      "word_count": 1543,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378885/where-will-trumps-tripp-route-central-asias-south-caucasus-take-china",
+      "title": "Where will Trump’s Tripp route in Central Asia’s South Caucasus take China?",
+      "word_count": 1899,
       "quality": "fulltext_deep",
       "is_premium": false
     }
