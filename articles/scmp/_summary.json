@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-22 17:16:46",
+  "ts": "2026-12-22 19:51:24",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/postmag/travel/article/3309493/how-drug-smuggler-and-his-mysterious-death-put-siargao-surfing-map",
+      "title": "How a drug smuggler and his mysterious death put Siargao surfing on the map",
+      "word_count": 3743,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
