@@ -1,33 +1,12 @@
 {
-  "ts": "2026-12-22 10:55:48",
+  "ts": "2026-12-22 14:50:32",
   "v": "scmp_v4",
-  "new_count": 4,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china",
-      "title": "Japan eyes 18-fold increase in arms exports, further straining ties with China",
-      "word_count": 1255,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
-      "title": "Has Malaysia’s Zahid overplayed his hand in pushing Anwar for snap polls?",
-      "word_count": 1146,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3378993/turkeys-unwanted-s-400s-come-catch-indonesia-russia-holds-keys",
-      "title": "Turkey’s unwanted S-400s come with a catch for Indonesia: Russia holds the keys",
-      "word_count": 1018,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3378973/australians-bali-pool-death-puts-indonesian-bystander-law-focus",
-      "title": "Australian’s Bali pool death puts Indonesian bystander law in focus",
-      "word_count": 1192,
+      "url": "https://www.scmp.com/week-asia/politics/article/3379020/better-nothing-indias-high-stakes-bet-imperfect-tejas-mk1a-jets",
+      "title": "Better than nothing? India’s high-stakes bet on imperfect Tejas Mk1A jets",
+      "word_count": 1223,
       "quality": "fulltext",
       "is_premium": false
     }
