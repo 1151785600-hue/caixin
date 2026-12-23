@@ -1,33 +1,12 @@
 {
-  "ts": "2026-12-23 11:04:11",
+  "ts": "2026-12-23 14:41:42",
   "v": "scmp_v4",
-  "new_count": 4,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
-      "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
-      "word_count": 1112,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
-      "title": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
-      "word_count": 1301,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379120/why-indias-balancing-act-iran-just-got-easier-netanyahu-out",
-      "title": "Why India’s balancing act on Iran just got easier with Netanyahu out",
-      "word_count": 1195,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379100/no-sara-duterte-no-clear-heir-battle-philippines-2028-presidency",
-      "title": "No Sara Duterte, no clear heir: the battle for the Philippines’ 2028 presidency",
-      "word_count": 1362,
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+      "title": "5 trends defining China’s AI industry in 2026, and what to expect next year",
+      "word_count": 1047,
       "quality": "fulltext",
       "is_premium": false
     }
