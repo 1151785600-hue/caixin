@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-24 14:41:38",
+  "ts": "2026-12-24 16:53:15",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
-      "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
-      "word_count": 1206,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
