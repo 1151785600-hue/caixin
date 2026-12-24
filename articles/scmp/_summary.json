@@ -1,26 +1,12 @@
 {
-  "ts": "2026-12-24 11:04:39",
+  "ts": "2026-12-24 14:41:38",
   "v": "scmp_v4",
-  "new_count": 3,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
-      "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-      "word_count": 1148,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379185/singapores-2026-viral-highlights-ministers-dear-you-slip-haze-row-and-ai-risks",
-      "title": "Singapore’s 2026 viral highlights: minister’s Dear You slip, haze row and AI risks",
-      "word_count": 1012,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran",
-      "title": "Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?",
-      "word_count": 1190,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+      "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+      "word_count": 1206,
       "quality": "fulltext",
       "is_premium": false
     }
