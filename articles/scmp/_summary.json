@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-24 16:53:15",
+  "ts": "2026-12-24 19:27:19",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3379200/how-dohas-chinese-dining-evolved-neighbourhood-staples-michelin-backed-fine-dining",
+      "title": "How Doha’s Chinese dining evolved from neighbourhood staples to Michelin-backed fine dining",
+      "word_count": 1547,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
