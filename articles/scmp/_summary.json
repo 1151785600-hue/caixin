@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-25 14:34:22",
+  "ts": "2026-12-25 16:54:19",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
-      "title": "The North Koreans risking their lives to flee to South Korea by shortest way",
-      "word_count": 1101,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
