@@ -1,19 +1,12 @@
 {
-  "ts": "2026-12-25 11:15:19",
+  "ts": "2026-12-25 14:34:22",
   "v": "scmp_v4",
-  "new_count": 2,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3379340/how-chinas-military-spent-past-year-gearing-its-key-2027-target",
-      "title": "How China’s military spent the past year gearing up for its key 2027 target",
-      "word_count": 1068,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379289/singapores-orchard-road-lights-christmas-can-it-remain-shopping-haven",
-      "title": "As Singapore’s Orchard Road lights up Christmas, can it remain a shopping haven?",
-      "word_count": 1327,
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
+      "title": "The North Koreans risking their lives to flee to South Korea by shortest way",
+      "word_count": 1101,
       "quality": "fulltext",
       "is_premium": false
     }
