@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-26 17:58:02",
+  "ts": "2026-12-26 19:59:16",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3364253/word-streat-6-hong-kong-chefs-share-pre-service-rituals-fuel-their-kitchens",
+      "title": "Word on the StrEAT: 6 Hong Kong chefs share pre-service rituals that fuel their kitchens",
+      "word_count": 1231,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
