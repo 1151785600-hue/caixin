@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-26 13:59:31",
+  "ts": "2026-12-26 15:56:48",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
+      "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
+      "word_count": 1443,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
