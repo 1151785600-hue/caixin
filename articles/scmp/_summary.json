@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-27 14:16:34",
+  "ts": "2026-12-27 16:41:27",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/science/article/3379439/just-10-pull-ups-us-navy-seals-fitness-test-goes-viral-chinese-social-media",
-      "title": "Just 10 pull-ups? US Navy Seal’s fitness test goes viral on Chinese social media",
-      "word_count": 1161,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
