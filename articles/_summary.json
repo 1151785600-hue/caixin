@@ -1,12 +1,17 @@
 {
-  "ts": "2026-12-28 04:33:25",
+  "ts": "2026-12-28 10:54:03",
   "v": "8.4",
-  "new_count": 1,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.caixinglobal.com/2026-12-28/china-investigates-former-jiangxi-executive-vice-governor-102519510.html",
-      "title": "China Investigates Former Jiangxi Executive Vice Governor",
-      "word_count": 568
+      "url": "https://www.caixinglobal.com/2026-12-28/chinas-science-funding-agency-faces-further-turmoil-as-official-is-dismissed-102519549.html",
+      "title": "China’s Science Funding Agency Faces Further Turmoil as Official Is Dismissed",
+      "word_count": 674
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-12-28/beijing-faces-secondary-school-squeeze-as-kindergarten-enrollment-falls-102519537.html",
+      "title": "Beijing Faces Secondary School Squeeze as Kindergarten Enrollment Falls",
+      "word_count": 631
     }
   ]
 }
