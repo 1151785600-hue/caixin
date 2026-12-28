@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-28 17:33:14",
+  "ts": "2026-12-28 20:24:19",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
-      "title": "Cuban president vows to ‘repel any aggression’ after US strikes Havana sites",
-      "word_count": 1446,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
