@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-28 20:24:19",
+  "ts": "2026-12-28 23:16:23",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/economy/global-economy/article/3379563/how-did-germany-end-importing-more-machinery-china-it-exports",
+      "title": "How did Germany end up importing more machinery from China than it exports?",
+      "word_count": 1658,
+      "quality": "fulltext_deep",
+      "is_premium": false
+    }
+  ]
 }
