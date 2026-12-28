@@ -1,47 +1,12 @@
 {
-  "ts": "2026-12-28 12:41:27",
+  "ts": "2026-12-28 17:33:14",
   "v": "scmp_v4",
-  "new_count": 6,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out",
-      "title": "The US attack on Cuba: what, where and why it was carried out",
-      "word_count": 1183,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3321056/80-years-wwii-chinas-interests-lie-peaceful-asia-pacific-rana-mitter",
-      "title": "80 years on from WWII, China’s interests lie in peaceful Asia-Pacific: Rana Mitter",
-      "word_count": 4368,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379537/built-locally-powered-abroad-catch-indias-submarine-ambition",
-      "title": "Built locally, powered abroad? The catch in India’s submarine ambition",
-      "word_count": 1131,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379567/resurgent-hardliners-inside-indonesias-recognition-successor-banned-islamist-group",
-      "title": "Resurgent hardliners? Inside Indonesia’s recognition of successor to banned Islamist group",
-      "word_count": 1137,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
-      "title": "Has Bangladesh handed Sheikh Hasina a political lifeline by blocking her return?",
-      "word_count": 1321,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
-      "title": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
-      "word_count": 1030,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
+      "title": "Cuban president vows to ‘repel any aggression’ after US strikes Havana sites",
+      "word_count": 1446,
       "quality": "fulltext",
       "is_premium": false
     }
