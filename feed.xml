@@ -5,8 +5,279 @@
   <link>https://1151785600-hue.github.io/caixin</link>
   <description>Deep reports from SCMP and Caixin (1000+ words)</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 08:45:44 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:20:55 +0800</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+    <title>[SCMP] ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?</title>
+    <link>https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it</link>
+    <guid isPermaLink="false">https://1151785600-hue.github.io/caixin/articles/scmp/20261229_scmp_3379638.html</guid>
+    <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p>When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable.</p><p>At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”. He later clapped Xi on the shoulder and, over a private dinner, signalled that Washington was open to selling China more American-made chips.</p><p>But despite the cordial exchanges at their fourth face-to-face meeting of 2026, China’s artificial intelligence industry faces growing uncertainty over its access to computing power.</p>]]></description>
+    <content:encoded><![CDATA[<p>When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable.</p>
+<p>At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”. He later clapped Xi on the shoulder and, over a private dinner, signalled that Washington was open to selling China more American-made chips.</p>
+<p>But despite the cordial exchanges at their fourth face-to-face meeting of 2026, China’s artificial intelligence industry faces growing uncertainty over its access to computing power.</p>
+<p>While Trump appears willing to allow sales of less advanced processors, the United States continues to block Beijing from accessing the cutting-edge chips needed to train frontier AI models. Caught between national security hawks in Congress and chipmakers eager for Chinese revenue, the White House is walking a fine line over how tight export controls should be.</p>
+<p>That tension burst into the open on Sunday, when Trump walked back an earlier pledge to sign the Export Controls Modernisation Act of 2026 – a sweeping China-focused chip bill passed by Congress. Calling it “misguided legislation”, he said he would let it take effect without his signature. Unless he changes course, the measure is set to become law on January 2.</p>
+<p>These competing pressures of national security, commercial interests, rival factions in Washington and the threat of Chinese retaliation, including rare earth export curbs, would likely trap US policy in a “muddled middle”, neither fully restrictive nor wholly permissive, according to researchers at consultancy Rhodium Group.</p>
+<p>“Given the reality of China’s export control leverage over critical inputs, a middling path on US tech controls, punctuated by short-term truces, is the likeliest outcome,” the researchers, Reva Goujon and Ben Reynolds, wrote in a recent report.</p>
+<p>A ‘muddled middle’ or self-sufficiency?</p>
+<p>On Sunday, Trump explained his reluctance to sign the bill, warning that tighter curbs would only spur Beijing to ramp up domestic chip production and wean itself off US technology. The remarks echoed a central debate among investors and analysts: would tougher restrictions hobble China’s AI ambitions or accelerate its push to build advanced home-grown chips and infrastructure?</p>
+<p>It is somewhat misguided to assume that because China continues importing foreign chips, it cannot develop its own semiconductor ecosystem in parallel</p>
+<p>Konstantin F. Pilz, Centre for Technology and Statecraft</p>
+<p>Semiconductor investor Gavin Baker pointed to DeepSeek’s mid-December release of V4.1 Flash 1214, citing it as evidence that Washington’s restrictions were pushing Chinese developers to adopt domestic alternatives. The company said it had trained the model on both Nvidia and Huawei Technologies chips and reported significant performance gains.</p>
+<p>“This means the China hawks in DC have likely done immeasurable damage to American national security and taken a guaranteed AI win vs China under the old GPU [graphics processing unit] export policy to a potential loss,” Baker wrote on social media.</p>
+<p>However, Konstantin F. Pilz, co-founder of the Washington-based think tank Centre for Technology and Statecraft (CTS), disagreed. In an interview, he said restrictions on advanced chips and semiconductor manufacturing equipment would handicap China’s domestic production far more than they would spur innovation.</p>
+<p>“Overall, I do not think the effect of export controls in accelerating China’s domestic semiconductor industry will be particularly strong,” Pilz said. “It is somewhat misguided to assume that because China continues importing foreign chips, it cannot develop its own semiconductor ecosystem in parallel.”</p>
+<p>Regardless of what Washington decides, Beijing’s push to develop its semiconductor industry is already scaling rapidly.</p>
+<p>In a December report, Bernstein projected that China’s market for wafer fabrication equipment – the machinery used to manufacture semiconductors – would nearly double from about US$57 billion in 2026 to US$108 billion by 2028. The market share of domestic suppliers, it estimated, would jump from 23 per cent in 2025 to about 49 per cent.</p>
+<p>“Localisation is no longer about replacing individual products,” Bernstein analyst Lin Qingyuan and his colleagues wrote. “It is about constructing an entire semiconductor stack.”</p>
+<p>For China’s AI developers, the near-term stakes could hardly be steeper. A recent CTS report estimated that US companies currently have access to about eight times as much AI computing capacity as their Chinese counterparts. If sweeping export controls cut off access to offshore chip foundries, smuggling networks, remote cloud rentals and foreign chipmaking tools, that advantage could widen to 71 times by 2030, it said.</p>
+<p>Among the leading developers, the gap is wider. CTS estimated that the top five US AI developers – OpenAI, Anthropic, Google, Meta Platforms and SpaceXSI – had access to 10 times as much compute on average as China’s top five: ByteDance, Alibaba Group Holding, Tencent Holdings, Z.ai and MiniMax.</p>
+<p>Compute is the processing capacity needed to train and run AI systems. With more of it, labs can run more experiments, speed up pre-training and reinforcement learning and let deployed models “think longer” on complex tasks while serving more users, CTS co-founders Pilz and Saif M. Khan said.</p>
+<p>Henry Fang, a former researcher at Beijing-based Moonshot AI, said Chinese developers had shown ingenuity in working around constraints.</p>
+<p>Hangzhou-based DeepSeek and Shanghai-based MiniMax, for instance, have introduced new techniques and models designed to squeeze better performance from less powerful chips made by domestic suppliers such as Huawei.</p>
+<p>However, Fang said even having 10 times as much compute did not automatically make a model 10 times smarter. There were also limits to what software enhancements could achieve, he added.</p>
+<p>“Algorithmic progress lets you catch up to today’s frontier at a lower cost – but as long as compute could help scale new architecture significantly, those with less compute will struggle to reach tomorrow’s frontier,” he said.</p>
+<p>Tightening the net</p>
+<p>Without new restrictions, CTS warned that the US computing advantage could narrow – and regulators and lawmakers have already moved to plug existing gaps.</p>
+<p>In November, the US Bureau of Industry and Security (BIS) issued a rule aimed at preventing Chinese companies from bypassing chip export restrictions by accessing advanced computing capacity through data centres in third countries.</p>
+<p>The measure extended licensing requirements for data centres in countries including Malaysia, Singapore, Indonesia, Thailand and Brazil. It also imposed stricter due diligence on foreign foundries manufacturing advanced semiconductors for Chinese designers.</p>
+<p>Then, on December 21, the US Congress passed the sweeping Export Controls Modernisation Act of 2026.</p>
+<p>Folding together several major bills – including the AI Overwatch Act, the Chip Security Act and the Match Act – the legislation seeks to tighten controls on advanced chip exports, align US allies in restrictions on chipmaking tools and stiffen penalties for unauthorised technology transfers and AI model extraction.</p>
+<p>The bill had drawn pushback from Europe and Japan, alongside warnings of retaliation from Beijing, where the Ministry of Commerce vowed a “resolute” response to protect domestic firms. The China Semiconductor Industry Association also condemned the “extreme legislation” and urged Beijing to review tariffs on US chip imports and sanction foreign entities backing the curbs.</p>
+<p>The pressure also extends beyond hardware. Tighter restrictions on model distillation – training a smaller model on the outputs of a larger one – could make it harder for Chinese developers to keep pace with leading US systems.</p>
+<p>Ellie Jiang, Macquarie’s head of Asia internet and software research, said in a recent note that limits on compute, anti-distillation measures and advances in recursive self-improvement (RSI) could widen the gap at the frontier. RSI refers to the process in which AI systems could help improve their own capabilities, potentially accelerating successive rounds of development.</p>
+<p>Western AI labs have accelerated their pace of new model releases this year compared with 2025, Jiang noted, whereas Chinese developers had slowed since the third quarter and appeared less frequently in the top 10 of major performance benchmarks.</p>
+<p>For China’s AI industry, tighter constraints could reshape the competitive landscape. “The market is pending consolidation,” Jiang wrote, predicting that fewer pure-play AI companies would be able to compete at the frontier while pushing more of the industry’s profits towards larger companies that provide computing power and build applications.</p>]]></content:encoded>
+    <category>SCMP</category>
+  </item>
+  <item>
+    <title>[SCMP] 17 arrested after worker buried alive in unauthorised Kowloon Peak works</title>
+    <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3379646/hong-kong-police-hunt-man-after-worker-buried-alive-unauthorised-slope-work</link>
+    <guid isPermaLink="false">https://1151785600-hue.github.io/caixin/articles/scmp/20261229_scmp_3379646.html</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p>Hong Kong police have arrested 17 people, including a director suspected of manslaughter, after a 50-year-old mainland Chinese worker was buried alive during unauthorised slope works on Kowloon Peak.</p><p>The 49-year-old director is also a shareholder of the local company that owns the site in the secluded Fu Yung Pei Village. Police said he was also arrested on suspicion of employing a person not lawfully employable and of aiding and abetting a breach of condition of stay.</p><p>Police are also seeking two other shareholders of the company.</p>]]></description>
+    <content:encoded><![CDATA[<p>Hong Kong police have arrested 17 people, including a director suspected of manslaughter, after a 50-year-old mainland Chinese worker was buried alive during unauthorised slope works on Kowloon Peak.</p>
+<p>The 49-year-old director is also a shareholder of the local company that owns the site in the secluded Fu Yung Pei Village. Police said he was also arrested on suspicion of employing a person not lawfully employable and of aiding and abetting a breach of condition of stay.</p>
+<p>Police are also seeking two other shareholders of the company.</p>
+<p>The others arrested include seven mainland two-way permit holders from Fujian, seven foreign domestic helpers – four from the Philippines and three from Indonesia – and a local man described as the employer’s driver and assistant.</p>
+<p>Ten of the workers and helpers had been staying in a nearby temporary structure fitted with beds and daily necessities. Police suspect it was used to house illegal workers.</p>
+<p>The landslide struck at about 5pm at a house in the village, affecting an area of around 1,125 square metres (12,100 square feet).</p>
+<p>The victim, Wen Shuangjin, a two-way permit holder from the mainland, was trapped under debris while doing foundation reinforcement and cement wall work on the ground floor.</p>
+<p>A police source said Wen was one of six workers, all from Fujian, who had taken a high-speed train from Xiamen to Shenzhen at about 8.20pm on Sunday.</p>
+<p>Someone then arranged for them to be picked up and taken across the border via Huanggang Port. They reached the site at Fei Ngo Shan, as Kowloon Peak is known, at about 2.30am on Monday and began work at around 3.30pm that afternoon.</p>
+<p>Less than two hours later, the slope gave way and buried Wen. His colleagues stopped work and shouted for help, alerting a 61-year-old local truck driver who called police. The driver had been hired to deliver construction materials to the site that day.</p>
+<p>Rescue workers found Wen unconscious and paramedics certified him dead at the scene at 5.25pm.</p>
+<p>Police arrested the five surviving workers, aged 47 to 56, on suspicion of working illegally.</p>
+<p>Large boulders remained on the collapsed slope on Tuesday morning and an excavator stood beside it. A glasshouse restaurant and a white single-storey house above the slope appeared deserted.</p>
+<p>At a cross-departmental press conference on Tuesday, Senior Superintendent Bruce Hung Ngan of the Kowloon East regional crime headquarters said police were still investigating whether an organised syndicate had arranged for the workers to come to Hong Kong, as well as their exact relationships and purpose of entry.</p>
+<p>“On-site investigations showed that the employer took no measures to ensure structural or construction safety at the site, did not hire professionals or registered contractors to carry out the works, and failed to provide safety measures for the workers,” he said.</p>
+<p>“Therefore, police arrested a 49-year-old man holding a Hong Kong identity card – a director of the company – on suspicion of manslaughter and employing illegal workers.”</p>
+<p>However, police declined to name the local company that owned the village site, citing the ongoing investigation and pending criminal proceedings.</p>
+<p>Assistant Director of Buildings Ella Yeung Yee-man said on Tuesday that, with no proposals submitted for approval, officials did not yet know what was meant to be built, or the project’s scope and the types of work involved.</p>
+<p>Yeung declined to say if authorities would check other nearby sites linked to the company for similar unauthorised works. She pledged, however, that the department would follow up strictly if any illegal or large-scale projects were uncovered.</p>
+<p>Raymond Chan Kin-sek, a former head of the government’s Geotechnical Engineering Office, said slope works were subject to stringent regulations and required simultaneous stabilising works such as soil nailing to ensure safety.</p>
+<p>“The soil at the bottom supports the soil above it. If you hollow out the bottom, the upper soil will easily slide down,” he explained. “If you skip [stabilising works] and keep digging, the slope will collapse sooner or later, and you will not have time to escape.”</p>
+<p>However, he cited challenges in inspecting illegal slope works on private property, noting that authorities mainly discovered them through tip-offs or by spotting suspected violations in aerial photos, which came with a time lag.</p>
+<p>“Even drones cannot patrol continuously or monitor every area. It relies on people reporting it,” he said, calling for more public education on the dangers of illegal slope works.</p>
+<p>Chau Sze-kit, chairman of the Hong Kong Construction Industry Employees General Union, said the hiring of illegal labour had been rampant in the construction sector in recent years - mainly in home renovation works and erection of scaffolding - but was rarely seen in slope works.</p>
+<p>“Slope works are very specialised and are usually carried out by specialist contractors. We have not heard of illegal workers being involved in them,” he said. “Because most of the time, slope maintenance is carried out by the government.”</p>
+<p>He added that the daily wage of a local construction worker stood at HK$1,400 (US$179), compared with just HK$300 to HK$550 for illegal workers from the mainland, prompting employers to take risks to cut costs.</p>
+<p>After visiting the site on Tuesday, Chau said the workers were likely hired for renovation work, and that the slope excavation behind the landslide appeared incidental.</p>
+<p>Chau highlighted the difficulty of conducting inspections to curb illegal labour, citing the remote location of the site and the fact that many such workers lived inside the homes they were renovating. He urged the government to strengthen deterrence by imposing stiffer penalties.</p>
+<p>The Federation of Hong Kong and Kowloon Labour Unions also urged the government to plug loopholes in the existing system and step up oversight of private slope works.</p>
+<p>The group expressed concerns over the occupational safety of illegal workers, who received limited protection and compensation as they were often afraid to seek help or report violations because of their illicit status.</p>
+<p>According to the Immigration Department, authorities arrested 1,264 illegal workers in 2025, an average of 105 a month. In the first 11 months of this year, 982 were arrested, with the monthly average falling to 89.</p>
+<p>A total of 569 employers of illegal workers were arrested last year, an average of 47 a month. Another 395 were arrested in the first 11 months of this year, with the monthly average dipping to 36.</p>
+<p>Hong Kong courts have set precedents for awarding employees’ compensation to illegal workers who died at work.</p>
+<p>On compensation for accidents arising out of and in the course of employment, numerous judgments have established that the Employees’ Compensation Ordinance gives the court discretion to treat a person employed under an illegal contract as if he had been employed under a valid one.</p>
+<p>In one example, garbage truck worker Leung Yuk-chun was killed in a traffic accident in 2001. In 2005, the District Court ruled that Leung, an illegal worker from the mainland, should be covered just like any other local worker.</p>
+<p>“So long as the work they are employed to do is lawful, I do not think an illegal worker should be treated any differently for the purpose of employees’ compensation from a local worker,” the presiding judge said.</p>
+<p>As a result, the 39-year-old’s wife was awarded HK$670,000.</p>
+<p>Additional reporting by Fiona Chow and Suki Su.</p>]]></content:encoded>
+    <category>SCMP</category>
+  </item>
+  <item>
+    <title>[SCMP] Brazen, deadly yet lucrative: inside Malaysia’s cable theft crisis</title>
+    <link>https://www.scmp.com/news/asia/southeast-asia/article/3379637/brazen-deadly-yet-lucrative-inside-malaysias-cable-theft-crisis</link>
+    <guid isPermaLink="false">https://1151785600-hue.github.io/caixin/articles/scmp/20261229_scmp_3379637.html</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p>Fourteen days. That was all it took for a cable theft suspect out on bail to be caught again in Malaysia last month.</p><p>He had been arrested at Petaling Jaya’s Mutiara Damansara MRT station on November 4 and was caught again at the Jinjang MRT station in Kuala Lumpur on November 18.</p><p>Such a revolving door of cable thieves is frustrating Prasarana, Malaysia’s state-owned public transport operator, as it tries to keep commuter trains running for millions of users.</p>]]></description>
+    <content:encoded><![CDATA[<p>Fourteen days. That was all it took for a cable theft suspect out on bail to be caught again in Malaysia last month.</p>
+<p>He had been arrested at Petaling Jaya’s Mutiara Damansara MRT station on November 4 and was caught again at the Jinjang MRT station in Kuala Lumpur on November 18.</p>
+<p>Such a revolving door of cable thieves is frustrating Prasarana, Malaysia’s state-owned public transport operator, as it tries to keep commuter trains running for millions of users.</p>
+<p>While Prasarana – which operates Klang Valley’s LRT, MRT and monorail networks, among other services – has managed to slash cable theft cases by half this year, the syndicates behind them are still managing to breach the operator’s defences.</p>
+<p>Cases dropped from 72 in 2025 to 35 as at end-November this year, with cable loss dropping from 6.8 million ringgit (US$1.64 million) to 1.99 million ringgit in one year, Prasarana Group chief health, safety, security, environment and sustainable development officer Idzqandar Abu Bakar said.</p>
+<p>The number of arrests has increased, he said.</p>
+<p>“It is very frustrating. As we move towards new measures and tighter controls, the people trying to steal innovate, too,” he said.</p>
+<p>“There is a strong financial incentive compared to the penalties they face. In terms of risk and reward, the financial reward is just too good. They are becoming more brazen,” he added.</p>
+<p>That brazenness spilled into public view last month when a viral video captured masked men cutting and hauling away roadside cables in broad daylight in Kuala Lumpur before fleeing in two vehicles even as bystanders threw traffic cones in a bid to stop them.</p>
+<p>The same month, a 22-year-old motorcyclist in Iskandar Puteri, Johor, was killed and his friend seriously injured after being run over by a pickup truck while attempting to stop fleeing cable thieves.</p>
+<p>A man has since been charged with murder.</p>
+<p>Last Friday, the newly opened East Coast Rail Link (ECRL) suffered service disruptions less than two weeks after commencing operations, after cables were cut and stolen along the stretch between Bentong and Maran in Pahang. The ECRL is operated by a joint venture of Malaysia Rail Link and China Communications Construction Company.</p>
+<p>Cable thieves in Malaysia have largely targeted rail networks, power grids and telecommunications lines, driven mainly by syndicates chasing quick cash from reselling copper, whose price has more than doubled in recent years.</p>
+<p>On the MRT lines, for example, Idzqandar said most stolen lines are power cables supplying electricity to trains.</p>
+<p>The thefts happen mostly along the tracks of the MRT lines where, unlike LRT lines, the cables are not encased in a concrete structure and instead sit exposed along the sides of the elevated tracks.</p>
+<p>“Depending on how much cable and what length they steal, we may have to shut down the line and deploy alternative services because trains can’t move from one location to another. Even if operations can continue, the cables still need to be replaced,” Idzqandar said.</p>
+<p>“Depending on the scale of the theft and whether we have spares, service disruptions can last anywhere from a few hours to a couple of days.”</p>
+<p>Beyond the Klang Valley’s urban rail lines, trains operated by Keretapi Tanah Melayu Berhad (KTMB) – Malaysia’s national railway operator – have also suffered heavily, logging more than 1,300 hours of delays in 2025 alone.</p>
+<p>In an incident in May this year, KTMB said about 100 metres (328 feet) of cable was stolen between Sungai Siput and Kamunting in Perak, disrupting the signalling system and affecting train operations in the northern sector.</p>
+<p>The theft was discovered by KTMB auxiliary police during an early-morning inspection, leaving several Electric Train Service and commuter trains delayed by more than 60 minutes.</p>
+<p>“KTMB views this cable theft incident seriously because it not only disrupts the smooth operation of trains, but also has implications for the safety and reliability of the country’s rail service system,” it said in a press release at the time.</p>
+<p>Even the ECRL, which officially opened this month and spans Kelantan, Terengganu, Pahang and Selangor, reported cable thefts during its construction. Ahead of its launch, authorities said about 200 auxiliary police personnel would be deployed to ECRL hotspots from November to tighten security against theft and keep operations running smoothly.</p>
+<p>Utility providers are grappling with the same problem.</p>
+<p>National power company Tenaga Nasional Berhad (TNB) recorded 439 cable theft incidents and 62.7 million ringgit in losses in the state of Selangor alone between January 2023 and September this year, according to Selangor Infrastructure and Agriculture Committee chairman Izham Hashim.</p>
+<p>He also said the Selangor Department of Irrigation and Drainage recorded 38 cases of cable and equipment theft at pump houses and water gates between 2023 and 2026, with losses estimated at 1.5 million ringgit.</p>
+<p>The Institution of Engineers, Malaysia (IEM) said that in electrical power transmission and distribution systems, copper and aluminium are the two predominant conductor materials, and both are widely used in the industry.</p>
+<p>They are commonly used in power distribution, substations, electrical installations, railway traction systems, signalling, control, communications, earthing and bonding systems, it said.</p>
+<p>“These cables are essential not only for the delivery of electricity but also for the monitoring, control, protection and safe operation of critical infrastructure,” IEM said.</p>
+<p>“Removing these cables can significantly affect infrastructure operations and safety,” it added.</p>
+<p>The thefts are largely driven by rising prices of copper.</p>
+<p>Before the Covid-19 pandemic, the metal traded at around 20 ringgit per kg before climbing to about 30 ringgit. It now fetches up to 50 ringgit per kg, said Joe Saravanan, president of the Malaysian Recyclers Association.</p>
+<p>“It is an international issue and thefts are happening in many places all over the world because of the rising price of copper mainly,” he said.</p>
+<p>In Britain, criminal gangs have been stealing copper cables, causing delays to trains and disruption to broadband and landline phones, news organisation BBC reported recently.</p>
+<p>Global copper prices have more than doubled over the past decade, jumping from an average of US$4,868 a tonne in 2016 to US$11,843 a tonne in December 2026, according to the London Metal Exchange data.</p>
+<p>While licensed scrapyards do not buy copper that has clear markings of the original owners, such as telecommunication or utility companies, it is possible for these markings to be removed by syndicates, Saravanan said.</p>
+<p>Copper is also found in items such as air-conditioning units and wires from homes, factories, construction sites or telecoms contractors.</p>
+<p>“As a business, we buy these items, but if we know things are stolen, we don’t buy them,” Saravanan said.</p>
+<p>“Sometimes we cannot verify everything that is sold to us, but we do keep records of those who sell it to us, including their vehicle numbers,” he added.</p>
+<p>The police, who issue operating licences to scrapyards that buy copper, aluminium and steel, also carry out checks on scrapyards, he said.</p>
+<p>“For our part, we tell all our members to work with the police and not to buy stolen goods, although the stolen metals might be hard to identify,” he said.</p>
+<p>Saravanan said the copper is then usually sold to local companies that manufacture copper products.</p>
+<p>One of the toughest challenges for Prasarana is dealing with syndicates’ evolving tactics, Idzqandar said.</p>
+<p>Culprits have found multiple ways to gain access to the tracks, slipping in from highways and main roads, breaching perimeter fencing, and climbing hillsides, concrete piers and viaduct structures.</p>
+<p>In some cases, they have even used billboards or extendable ladders mounted on pickup trucks to scale tall piers, Idzqandar said.</p>
+<p>They have also honed the times at which they strike to exploit safety rules.</p>
+<p>While syndicates previously struck during engineering hours, which are typically from 1am to 4am, they are now targeting the period between 10pm and 11pm, or just after train services start, from 5am to 8am.</p>
+<p>“The culprits monitor sites before moving in for just five to 10 minutes, pulling and rolling out the cables quickly before disappearing,” he said.</p>
+<p>The thieves clearly have technical knowledge, knowing how to cut power cables during train operations without getting electrocuted, he said. In some cases, even newly replaced cables have been stolen from the exact same spot within a span of two to three weeks.</p>
+<p>“They learn what we are doing and figure out how else to circumvent the system. We always have to be one step ahead or plug the gaps. It’s an ever challenging task,” he said.</p>
+<p>An engineer who works for a utilities company said some syndicates target cables inside utility manholes along roads.</p>
+<p>The operation typically involves two teams positioned at separate manholes. Once the cables are cut at two separate ends, a pickup truck at one end pulls them out, said the engineer, who asked to remain anonymous because he is not permitted to speak to the media.</p>
+<p>“There are insiders involved who know what to cut without getting electrocuted, although there have been some instances where it has gone wrong for them,” he said.</p>
+<p>In March, three men were found dead in an open field in Ipoh, believed to have been electrocuted while trying to steal cables from an electricity pole.</p>
+<p>In October, an unidentified man was found dead near a substation in Kota Tinggi, Johor with cutting and prying tools nearby. He was suspected to have been electrocuted while trying to cut live cables.</p>
+<p>Utilities and rail operators need to adopt a proactive “security-by-design” approach, building cable protection into every stage of infrastructure planning, installation and operation, IEM said.</p>
+<p>Operators should explore alternative conductor materials such as aluminium, which is cheaper, where technically feasible, while strengthening physical protection and restricting unauthorised access to cable installations, it said.</p>
+<p>It also urged tighter monitoring and surveillance of critical infrastructure, including cable continuity monitoring and real-time alarms to detect damage or removal.</p>
+<p>Idzqandar said security personnel have been trained to go onto Prasarana’s tracks safely alongside dedicated teams tasked with monitoring cable thefts using night-vision binoculars.</p>
+<p>Not all locations can accommodate fixed cameras, so portable and solar-powered closed-circuit television cameras (CCTVs), high-resolution lighting and drones have also been deployed, he said.</p>
+<p>Physical barriers such as barbed wire, spikes and anti-climb fences have also been installed.</p>
+<p>Prasarana is conducting a proof-of-concept trial of fibre monitoring systems and working to integrate artificial intelligence-based analytics into its CCTVs.</p>
+<p>Over the long term, Idzqandar said encasing cables could help, although the cost of doing so would be significant.</p>
+<p>Other countries have adopted prevention methods such as embedding “cable DNA” into the copper so stolen material found at scrap shops can be traced.</p>
+<p>Beyond the tracks and grids, IEM and Prasarana said engineering measures alone may not be sufficient.</p>
+<p>Stricter penalties, stronger enforcement against cable thieves and illegal purchasers, as well as improved traceability of scrap metal transactions are needed to deter thieves, they said.</p>
+<p>Idzqandar said Prasarana is also working with the Ministry of Transport and the Attorney General’s Chambers to enhance the penalties.</p>
+<p>When culprits cannot be caught red-handed cutting lines, they are often charged with offences under the Minor Offences Act, which carries a fine of up to 1,000 ringgit, up to a year’s jail, or both.</p>
+<p>In some cases, fines have landed between 300 ringgit and 1,000 ringgit, Idzqandar said.</p>
+<p>“Cable theft must be recognised as a serious threat to public safety and essential services, not merely the loss of valuable materials,” IEM said.</p>
+<p>This story was first published by CNA</p>]]></content:encoded>
+    <category>SCMP</category>
+  </item>
+  <item>
+    <title>[SCMP] National security cases, Abby Choi murder: Hong Kong’s biggest trials of 2026</title>
+    <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3379626/national-security-cases-abby-choi-murder-hong-kongs-biggest-trials-2026</link>
+    <guid isPermaLink="false">https://1151785600-hue.github.io/caixin/articles/scmp/20261229_scmp_3379626.html</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p>The Hong Kong courts continued to come under heavy international scrutiny in 2026, as a final batch of national security trials involving opposition leaders came to their conclusions.</p><p>Prominent activists, including Jimmy Lai Chee-ying and Joshua Wong Chi-fung, received substantial jail sentences under the Beijing-decreed national security law, triggering fresh rounds of Western condemnation.</p><p>In his annual speech during the opening of the legal year, Chief Justice Andrew Cheung Kui-nung said the city’s rule of law was “far more robust and enduring than the outcome of any single case”, while indicating that he had grown tired of persistent attacks on the judiciary.</p>]]></description>
+    <content:encoded><![CDATA[<p>The Hong Kong courts continued to come under heavy international scrutiny in 2026, as a final batch of national security trials involving opposition leaders came to their conclusions.</p>
+<p>Prominent activists, including Jimmy Lai Chee-ying and Joshua Wong Chi-fung, received substantial jail sentences under the Beijing-decreed national security law, triggering fresh rounds of Western condemnation.</p>
+<p>In his annual speech during the opening of the legal year, Chief Justice Andrew Cheung Kui-nung said the city’s rule of law was “far more robust and enduring than the outcome of any single case”, while indicating that he had grown tired of persistent attacks on the judiciary.</p>
+<p>But that declaration did little to stop the war of words between Beijing and Hong Kong authorities on the one hand and Western politicians and activists on the other amid ongoing geopolitical tensions.</p>
+<p>The city’s courts also drew significant attention during socialite Abby Choi Tin-fung’s murder trial, as well as proceedings arising from the catastrophic fire at Wang Fuk Court in late 2025.</p>
+<p>The South China Morning Post recaps the most high-profile cases in the past year.</p>
+<p>1. Jimmy Lai ‘effectively jailed for life’ after 20-year sentence</p>
+<p>In February, Lai and eight associates received lengthy jail sentences on collusion and sedition charges for attempts to instigate foreign sanctions against Beijing and Hong Kong authorities.</p>
+<p>Lai’s 20-year sentence remains the heaviest penalty imposed on an individual under the national security law to date. The 79-year-old’s relatives and supporters said the jail term was equivalent to a life sentence.</p>
+<p>The founder of the Apple Daily newspaper has decided not to appeal against his conviction or sentence, but legal proceedings remain ongoing as his lawyers seek to prevent the government from confiscating more than HK$123 million in property linked to his convictions.</p>
+<p>2. 10 more years for Joshua Wong over sanctions push</p>
+<p>The poster boy of Hong Kong’s Occupy movement in 2014, Wong was sentenced to 10 additional years behind bars in November, after pleading guilty to conspiring with fugitive ex-lawmaker Nathan Law Kwun-chung to promote anti-China sanctions in the aftermath of the 2019 anti-government protests.</p>
+<p>The 30-year-old, who had been set to complete a sentence of four years and eight months for conspiracy to commit subversion on January 7 next year, will now be released in 2036 instead. He has lodged an appeal against the sentence.</p>
+<p>3. June 4 activists who decried Beijing ‘dictatorship’ jailed</p>
+<p>Three former organisers of Hong Kong’s Tiananmen Square vigils received up to seven years and three months behind bars in September, following their convictions for inciting subversion over their calls to end “one-party dictatorship” in mainland China.</p>
+<p>Former lawmakers Lee Cheuk-yan and Albert Ho Chun-yan and barrister-turned-activist Chow Hang-tung were jailed for advocating a change in China’s central leadership at various public events, including what was once the only large-scale commemoration on Chinese soil of Beijing’s crackdown on pro-democracy protesters in 1989.</p>
+<p>The Hong Kong Alliance in Support of Patriotic Democratic Movements of China, which organised the annual candlelight vigils, was also fined HK$1.5 million (US$191,000).</p>
+<p>Lee and Chow have appealed against their convictions and sentences. Ho, who pleaded guilty to the charge, did not lodge an appeal.</p>
+<p>4. Unofficial primary contestants’ appeal quashed</p>
+<p>The Court of Final Appeal delivered a written decision this month agreeing to examine legal questions arising from the convictions of 11 opposition activists, in a landmark subversion case linked to an unofficial legislative primary election in 2020.</p>
+<p>But the top court found no merits in the individual defences of eight of the appellants, ruling that their convictions were supported by “ample” evidence of their participation in a scheme to paralyse the government.</p>
+<p>The appeals were first dismissed in February by the lower Court of Appeal, which upheld the trial court’s conclusion that the election “scheme” aimed at undermining the government.</p>
+<p>5. Abby Choi’s murderers sentenced to life imprisonment</p>
+<p>The trial over one of the most notorious murders in Hong Kong’s history ended with the three suspects being sentenced to life imprisonment this month.</p>
+<p>Choi’s ex-husband, Alex Kwong Kong-chi, his father, retired police sergeant Kwong Kau, and Alex’s elder brother, Anthony Kwong Kong-kit, played separate but equally significant roles in the murder on February 21, 2023.</p>
+<p>The trio also pleaded guilty to dismembering the model’s corpse before some of her dismembered remains were found in a remote village flat three days later.</p>
+<p>The presiding judge called the murder “butchery”, adding that, in many people’s eyes, Kwong Kau, whom he identified as the mastermind, deserved to die in prison for his crimes.</p>
+<p>All three men have appealed against their convictions for murder.</p>
+<p>6. Court backs law criminalising calls to boycott ‘patriots-only’ polls</p>
+<p>In a landmark ruling in June, the Court of Final Appeal upheld the constitutionality of a 2021 law criminalising calls to boycott Hong Kong’s “patriots-only” elections.</p>
+<p>The five presiding judges, including the late Australian non-permanent justice William Gummow, found the move was essential to achieving Beijing’s aim of governance by “patriots” under the “one country, two systems” policy, following sweeping electoral reforms by China’s legislature that year.</p>
+<p>They rejected a challenge by former Chinese University of Hong Kong student union president Jacky So Tsun-fung, who received a suspended jail sentence for reposting a social media message urging Hongkongers to cast blank votes in the 2021 Legislative Council election.</p>
+<p>7. Restrictions on journalists’ access to car registration records upheld</p>
+<p>The Hong Kong Journalists Association lost a judicial review in March over the government’s decision to tighten reporters’ access to its vehicle registry.</p>
+<p>The High Court ruling followed the top court’s decision that a freelance producer was entitled to access Transport Department records while making a documentary critical of police action during the 2019 anti-government protests.</p>
+<p>Under the new policy introduced in 2024, reporters must submit written requests to the Transport Department before they can access the personal information of car owners for professional purposes.</p>
+<p>While the lower court acknowledged the significant impact the restrictions had on bona fide investigative journalism, it held that the policy was not unlawful and that authorities’ handling of media applications was not so unreasonable as to amount to a public law error.</p>
+<p>The association expressed disappointment at the outcome, noting that most applications by reporters had been rejected without detailed reasons given.</p>
+<p>8. Wang Fuk Court renovation contractor, consultant charged</p>
+<p>In a joint enforcement action in June by police and the Independent Commission Against Corruption, seven people and two engineering firms were charged with 25 offences for their alleged roles in the Wang Fuk Court fire in Tai Po, Hong Kong’s deadliest blaze in decades.</p>
+<p>The seven defendants held various roles in Wang Fuk Court’s HK$336 million renovation project through consultant Will Power Architects and main contractor Prestige Construction and Engineering. They were charged with manslaughter, conspiracy to defraud, money laundering, attempting to pervert the course of public justice and tax evasion.</p>
+<p>The charges came after an independent inquiry into the disaster revealed widespread corruption in the building maintenance industry and systemic failures in government oversight.</p>
+<p>Separately, the Buildings Department filed 259 summons charges in September against Will Power, Prestige and four individuals over alleged failures to meet safety standards.</p>]]></content:encoded>
+    <category>SCMP</category>
+  </item>
+  <item>
+    <title>[SCMP] Jeju Air crash: South Korean families ‘trapped in pain’ without justice, 2 years on</title>
+    <link>https://www.scmp.com/week-asia/people/article/3379615/jeju-air-crash-south-korean-families-trapped-pain-without-justice-2-years</link>
+    <guid isPermaLink="false">https://1151785600-hue.github.io/caixin/articles/scmp/20261229_scmp_3379615.html</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p>Two years after losing her parents and brother in South Korea’s Jeju Air disaster, Kim Yoo-jin is still waiting for answers about what happened aboard flight 7C2216.</p><p>“My life has remained frozen since the day of the disaster. Every moment of living is like a nightmare,” Kim, 46, told This Week in Asia.</p><p>“We all remain trapped in the pain of that day, with no meaningful recovery or return to normal life,” she said.</p>]]></description>
+    <content:encoded><![CDATA[<p>Two years after losing her parents and brother in South Korea’s Jeju Air disaster, Kim Yoo-jin is still waiting for answers about what happened aboard flight 7C2216.</p>
+<p>“My life has remained frozen since the day of the disaster. Every moment of living is like a nightmare,” Kim, 46, told This Week in Asia.</p>
+<p>“We all remain trapped in the pain of that day, with no meaningful recovery or return to normal life,” she said.</p>
+<p>Kim represents the families of the victims who, frustrated by the pace of the investigation, decided to boycott a government-led memorial marking the second anniversary of the crash that killed all but two of the 181 people on board.</p>
+<p>The government cancelled its ceremony after the families went ahead with their own commemoration at Muan International Airport. The airport has remained closed since the plane from Bangkok landed on its belly, overshot the runway, slammed into a concrete mound and burst into flames on December 29, 2024.</p>
+<p>On Tuesday, hundreds of bereaved families took part in a memorial service during which the names of all the victims were read.</p>
+<p>They later marched to the disaster site, visiting the hangar where the victims’ personal belongings are stored and the concrete embankment struck by the aircraft.</p>
+<p>Many bereaved families have pitched tents inside the passenger terminal, where they have been staging an indefinite sit-in.</p>
+<p>Kim, whose brother was 44 when he died, said the “difficult decision” to shun the official memorial was made to bring to the public’s attention the current state of the investigation, the delays in establishing the facts and “the way the government has effectively left the matter unattended”.</p>
+<p>The families have also decided to postpone a third joint funeral for victims whose remains were only recently identified.</p>
+<p>“Otherwise, we would once again have an elaborate memorial ceremony, with officials saying they would honour the victims and pledging to conduct a thorough investigation – words amounting to nothing more than empty promises,” Kim said.</p>
+<p>‘Empty words’</p>
+<p>President Lee Jae Myung issued a fresh apology to the families, acknowledged that the government had failed to respond adequately to their demands for a thorough investigation and vowed to unearth the truth.</p>
+<p>“I deeply apologise for failing to properly recover and honour the victims and for causing you, the bereaved families, further suffering,” Lee said in a social media post on Tuesday.</p>
+<p>“Uncovering the truth and helping you resume your everyday lives are responsibilities the government must fulfil to the very end. We will honour those responsibilities.”</p>
+<p>In March, Lee ordered an investigation into how human remains had gone undiscovered for more than a year in sacks of debris stored at the airport. He also called for severe disciplinary action against those responsible.</p>
+<p>A search requested by the families had turned up 1,832 items presumed to be human remains as of October, local media reported.</p>
+<p>The families said authorities had failed to order further searches even as relatives themselves continued to find remains.</p>
+<p>In October, the transport ministry placed eight employees on standby and began disciplinary proceedings over the handling of the recovery operation.</p>
+<p>Yoo Jeong-im, 70, lost her daughter, a doctor, her son-in-law and her grandchildren, who were in middle school.</p>
+<p>“Two years have passed, yet my clock is still stopped at 9.03am on December 29, 2024,” she told the Seoul Shinmun daily.</p>
+<p>“Until the exact truth behind the disaster is uncovered and those responsible are punished, I simply cannot let my family go,” she said.</p>
+<p>The families still have to wait until the first half of 2027 for the Aviation and Railway Accident Investigation Board to release its final report on what caused the crash.</p>
+<p>The families say the investigation has stalled, pointing to crucial reanalyses – covering both the bird strike that preceded the loss of the aircraft’s power and the concrete structure housing a set of antennas called a localiser – that are missing from the interim report.</p>
+<p>Credibility crisis</p>
+<p>Kim Young-heon, another member of the families’ council, said the government must acknowledge that the improperly installed mound had made the crash more deadly.</p>
+<p>The localiser should have been installed on supports designed to break apart on impact, he said.</p>
+<p>“An apology that doesn’t specify who did what wrong is nothing more than empty words,” he said.</p>
+<p>In March, the Board of Audit and Inspection called for disciplinary action against five officials from the transport ministry and Korea Airports Corporation over inadequate safety reviews of the mound.</p>
+<p>Police have said they could accurately determine individual responsibility only after the final findings are released.</p>
+<p>Of the 74 people under investigation, 67 are suspected of professional negligence resulting in death or injury and have yet to be referred to prosecutors.</p>
+<p>The remaining seven, all transport ministry officials, were referred to prosecutors in August on suspicion of preparing false media releases claiming the embankment complied with regulations. Prosecutors subsequently requested further investigation and no one has been indicted, local media reported.</p>
+<p>Kim Yoo-jin said the delays in establishing responsibility also hampered the families’ efforts to secure compensation through the courts.</p>
+<p>Few had accepted insurance settlements, which would allow them to receive reparation without establishing who was responsible for the disaster, she said.</p>
+<p>Son Won-bae, a professor of fire service administration at Chodang University, said criticism of the investigation had centred on the composition of investigative committees and the authorities’ reluctance to disclose their findings.</p>
+<p>“The failure of the authorities to produce clear and definitive findings, combined with restrictions on the participation of bereaved families, has left the investigation facing a serious crisis of credibility,” he said.</p>
+<p>Kwon Bo-hun, a professor of aviation safety management at Far Eastern University, said the inquiry had exposed a lack of institutional experience, specialist personnel and equipment in South Korea’s air accident investigation system.</p>
+<p>The government needed to explain to the public where the accident investigators’ responsibilities ended and those of the police began, he said.</p>
+<p>Establishing how the crash happened was a separate task from determining whether anyone had been negligent or broken the law, according to Kwon.</p>
+<p>Kim acknowledged that the disaster had led to safety improvements elsewhere in South Korea.</p>
+<p>“Through the sacrifice of the lives of our loved ones, improvements to localiser mounds at seven airports across the country have been nearly completed,” she said.</p>
+<p>Kim recalled the hopes the families had placed in Lee’s pledge a year ago to give accident investigators greater independence.</p>
+<p>“When the Aviation and Railway Accident Investigation Board was transferred from the transport ministry to the Prime Minister’s Office and a special team was established, we believed that a genuine investigation into the truth would finally take place,” she said.</p>
+<p>“We waited another year, but nothing has changed.”</p>]]></content:encoded>
+    <category>SCMP</category>
+  </item>
   <item>
     <title>[SCMP] The US attack on Cuba: what, where and why it was carried out</title>
     <link>https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out</link>
@@ -166,6 +437,51 @@
 <p>However, he cautioned against reading too much into the raw numbers alone. “You have to examine the value chain and assess how much of China’s exports to Germany are at the mid-to-low end versus the high end,” he said.</p>
 <p>Zhao said China and the EU were locked in a “slow-motion trade war” that carried risks for Chinese exporters because European scrutiny of issues such as rules of origin, production costs, subsidies and data security was likely to intensify.</p>
 <p>“Germany and the EU are becoming a high-margin but high-friction market for Chinese exporters – a new reality that Chinese companies must confront,” he said.</p>]]></content:encoded>
+    <category>SCMP</category>
+  </item>
+  <item>
+    <title>[SCMP] Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026</title>
+    <link>https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026</link>
+    <guid isPermaLink="false">https://1151785600-hue.github.io/caixin/articles/scmp/20261229_scmp_3379553.html</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p>As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational manufacturing tools.</p><p>Despite tightened Washington export controls, the country’s chipmakers leaned on state capital, mounted blockbuster stock listings and took advantage of surging domestic AI demand to localise critical links in the supply chain.</p><p>Here’s a look at milestones across major sectors that defined China’s chip self-reliance drive throughout the year.</p>]]></description>
+    <content:encoded><![CDATA[<p>As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational manufacturing tools.</p>
+<p>Despite tightened Washington export controls, the country’s chipmakers leaned on state capital, mounted blockbuster stock listings and took advantage of surging domestic AI demand to localise critical links in the supply chain.</p>
+<p>Here’s a look at milestones across major sectors that defined China’s chip self-reliance drive throughout the year.</p>
+<p>AI chips: supernode adoption</p>
+<p>Home-grown AI processors reached a tipping point in 2026, as US tech giant Nvidia grappled with tighter US export controls and regulatory headwinds over its alleged chip diversions to China.</p>
+<p>Huawei Technologies led the charge, accelerating the roll-out of its Ascend 950 series and SuperPoD architecture, which links thousands of chips into a single computing cluster rivalling Nvidia’s systems. The Shenzhen-based tech giant expects shipments of its Ascend chips to grow tenfold over the next five years, after surpassing 1 million units in 2026.</p>
+<p>Beyond Huawei, supernodes have emerged as a key battlefield for domestic AI chipmakers as they seek to scale up their own computing power.</p>
+<p>Shanghai-based Biren Technology unveiled a 1,024-card supernode in July, using optical data transmission to bypass current hardware limits. Other contenders including MetaX Integrated Circuits and Enflame Technology also showcased progress on their supernode prototypes based on optical interconnects.</p>
+<p>Meanwhile, domestic challengers such as Hygon Information Technology and Alibaba Group Holding expanded their own cloud and enterprise processors to shrink China’s reliance on imported graphics processing units.</p>
+<p>Alibaba’s AI supernode entered commercial service in August, running on Zhenwu M890 chips launched in May, with Ulanqab in northern China’s Inner Mongolia autonomous region serving as its first deployment hub.</p>
+<p>Alibaba owns the South China Morning Post.</p>
+<p>Memory: riding the global supercycle</p>
+<p>China’s twin memory company pillars, ChangXin Memory Technologies (CXMT) and Yangtze Memory Technologies Corp (YMTC), capitalised on soaring global memory prices and surging demand from AI data centres.</p>
+<p>CXMT, the dynamic random-access memory (DRAM) giant seen as China’s best hope to catch up with memory giants Samsung Electronics and SK Hynix, saw its shares surge 466 per cent during a blockbuster Shanghai debut and unveiled a fifth-generation DRAM technology platform, dubbed G5, reaching an 11.95-nanometre process threshold that narrowed the gap with the foreign rivals.</p>
+<p>The Hefei-based chipmaker is also pressing ahead with an alternative chip architecture called “4F square” that its US rival Micron Technology has chosen to bypass, highlighting an industry divide over how best to pack more data onto silicon under cost and geopolitical constraints.</p>
+<p>YMTC, meanwhile, broke into the world’s top three NAND flash memory suppliers by volume for the first time in the second quarter, capturing 14 per cent of global NAND bit shipments – a measure of total storage capacity shipped rather than total chip units, according to data from Counterpoint Research.</p>
+<p>Chip design: Tau scaling law and EDA consolidation</p>
+<p>Unveiled by Huawei in May, the “Tau scaling law” set out a blueprint to sidestep lithography sanctions by using 3D hybrid bonding to stack die, slash signal propagation delays and achieve 1.4nm-equivalent transistor density by 2031.</p>
+<p>That architectural shift also spurred rapid innovation in the electronic design automation (EDA) sector, where complex back-end verification has long been dominated by foreign giants Synopsys, Cadence and Siemens EDA.</p>
+<p>In June, domestic EDA leader Empyrean Technology launched Argus, a 3D integrated-circuit physical verification platform built specifically to support the Tau framework.</p>
+<p>Manufacturing: foundries flat out</p>
+<p>Chinese contract chipmakers operated at full capacity in 2026 as domestic AI infrastructure orders poured in.</p>
+<p>Semiconductor Manufacturing International Corp (SMIC), China’s largest contract chipmaker, saw its full-year revenue on track to hit an all-time high of more than US$9 billion, as supply chain localisation kept its fabs running at full tilt.</p>
+<p>Hua Hong Grace Semiconductor, the second-largest player, committed US$2 billion in September to expand capacity while aggressively pushing into silicon photonics, as demand spilled over into mature-node chips.</p>
+<p>The two fabs, backed by China’s state-run “Big Fund”, also consolidated major manufacturing facilities this year to streamline operations while scaling up production capacity.</p>
+<p>SMIC completed a record 40.6 billion yuan (US$6.1 billion) share-based buyout of its Beijing subsidiary – Semiconductor Manufacturing North China – in June. Three months later, Hua Hong announced it had completed the consolidation of its sister foundry Shanghai Huali Microelectronics in a restructuring valued at about US$1.2 billion.</p>
+<p>Chip equipment: from prototypes to scale</p>
+<p>With advanced foreign machinery restricted by US export controls, domestic fabs set aggressive procurement targets for Chinese equipment.</p>
+<p>State-backed lithography specialist Shanghai Micro Electronics Equipment restructured assets in January to prioritise core tool development.</p>
+<p>In October, Chinese start-up Langdao Silex unveiled a prototype extreme ultraviolet light-source machine – a component often described as the “heart” of advanced lithography systems. Ninety per cent of the machine’s components were localised, with the vast majority of core parts developed in-house.</p>
+<p>In September, etching giant Advanced Micro-Fabrication Equipment unveiled six new wafer-processing machines in a single day.</p>
+<p>Still, industry insiders warned that transitioning local tools from technical viability to mass commercial reliability remains China’s toughest test.</p>
+<p>Materials: targeting supply chokepoints</p>
+<p>In 2026, Beijing increasingly turned its focus towards foundational raw materials long dominated by US and Japanese suppliers as part of its 15th five-year plan.</p>
+<p>In April, researchers discovered a new source of high-purity quartz in western China’s Tibet autonomous region, potentially reducing the country’s reliance on US-dominated imports of the critical material to make solar panels and semiconductors.</p>
+<p>In photoresists – a light-sensitive material essential for transferring circuit patterns onto silicon wafers during lithography – Chinese chemical makers accelerated breakthroughs in semiconductor-grade products.</p>
+<p>Xuzhou B&C Chemical, a major domestic supplier of photoresist, said in March that it aimed to achieve mass production of several core photoresist materials used in advanced processes within five years.</p>]]></content:encoded>
     <category>SCMP</category>
   </item>
   <item>
