@@ -1,6 +1,14 @@
 {
-  "ts": "2026-12-29 20:40:57",
+  "ts": "2026-12-29 22:05:23",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+      "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+      "word_count": 1345,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
