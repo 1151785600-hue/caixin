@@ -1,27 +1,13 @@
 {
-  "ts": "2026-12-29 07:55:04",
+  "ts": "2026-12-29 11:52:09",
   "v": "scmp_v4",
-  "new_count": 3,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379626/national-security-cases-abby-choi-murder-hong-kongs-biggest-trials-2026",
-      "title": "National security cases, Abby Choi murder: Hong Kong’s biggest trials of 2026",
-      "word_count": 1207,
+      "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+      "title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+      "word_count": 1002,
       "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/people/article/3379615/jeju-air-crash-south-korean-families-trapped-pain-without-justice-2-years",
-      "title": "Jeju Air crash: South Korean families ‘trapped in pain’ without justice, 2 years on",
-      "word_count": 1117,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379637/brazen-deadly-yet-lucrative-inside-malaysias-cable-theft-crisis",
-      "title": "Brazen, deadly yet lucrative: inside Malaysia’s cable theft crisis",
-      "word_count": 1891,
-      "quality": "fulltext_deep",
       "is_premium": false
     }
   ]
