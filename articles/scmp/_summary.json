@@ -1,19 +1,12 @@
 {
-  "ts": "2026-12-30 11:27:35",
+  "ts": "2026-12-30 14:55:15",
   "v": "scmp_v4",
-  "new_count": 2,
+  "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379808/why-malaysias-real-market-risk-isnt-politics-its-price-survival",
-      "title": "Why Malaysia’s real market risk isn’t politics – it’s the price of survival",
-      "word_count": 1194,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade",
-      "title": "Megaspeed charges spotlight Singapore’s powers to police AI chip trade",
-      "word_count": 1041,
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal",
+      "title": "Wallem, Global Ports joint venture wins 10-year Kai Tak Cruise Terminal contract",
+      "word_count": 1011,
       "quality": "fulltext",
       "is_premium": false
     }
