@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-29 21:38:12",
+  "ts": "2026-12-30 04:46:22",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2026-12-30/china-nursing-homes-close-at-rate-of-five-a-day-expert-says-102520369.html",
+      "title": "China Nursing Homes Close at Rate of Five a Day, Expert Says",
+      "word_count": 690
+    }
+  ]
 }
