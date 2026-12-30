@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-30 14:55:15",
+  "ts": "2026-12-30 17:20:45",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal",
-      "title": "Wallem, Global Ports joint venture wins 10-year Kai Tak Cruise Terminal contract",
-      "word_count": 1011,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
