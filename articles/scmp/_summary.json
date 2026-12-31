@@ -1,21 +1,6 @@
 {
-  "ts": "2026-12-31 15:07:32",
+  "ts": "2026-12-31 17:33:44",
   "v": "scmp_v4",
-  "new_count": 2,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
-      "title": "What do the US military’s 2026 advances mean for its arms race with China?",
-      "word_count": 1210,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379971/atmosphere-amazing-crowds-gather-hong-kongs-fireworks-return",
-      "title": "Hong Kong will ‘shine even brighter’ in 2027, John Lee says in New Year message",
-      "word_count": 1204,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
