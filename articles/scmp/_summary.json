@@ -1,40 +1,19 @@
 {
-  "ts": "2026-12-31 11:46:21",
+  "ts": "2026-12-31 15:07:32",
   "v": "scmp_v4",
-  "new_count": 5,
+  "new_count": 2,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379966/2026-chinas-year-intensive-strategic-major-power-diplomacy",
-      "title": "2026 – China’s year of intensive, strategic major-power diplomacy",
-      "word_count": 1094,
+      "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
+      "title": "What do the US military’s 2026 advances mean for its arms race with China?",
+      "word_count": 1210,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
-      "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
-      "word_count": 1443,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead",
-      "title": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
-      "word_count": 1094,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379935/mind-gap-hong-kongs-construction-industry-riddled-faults-2026",
-      "title": "Mind the gap: Hong Kong’s construction industry riddled with faults in 2026",
-      "word_count": 1032,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379945/can-myanmar-persuade-rebel-armies-join-peace-talks-chinas-backing",
-      "title": "Can Myanmar persuade rebel armies to join peace talks with China’s backing?",
-      "word_count": 1066,
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379971/atmosphere-amazing-crowds-gather-hong-kongs-fireworks-return",
+      "title": "Hong Kong will ‘shine even brighter’ in 2027, John Lee says in New Year message",
+      "word_count": 1204,
       "quality": "fulltext",
       "is_premium": false
     }
