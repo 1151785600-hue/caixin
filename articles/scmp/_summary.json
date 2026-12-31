@@ -1,300 +1,41 @@
 {
-  "ts": "2026-12-31 07:44:24",
+  "ts": "2026-12-31 11:46:21",
   "v": "scmp_v4",
-  "new_count": 42,
+  "new_count": 5,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
-      "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
-      "word_count": 1247,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379966/2026-chinas-year-intensive-strategic-major-power-diplomacy",
+      "title": "2026 – China’s year of intensive, strategic major-power diplomacy",
+      "word_count": 1094,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379827/how-china-hawk-mike-waltzs-new-role-trump-mouthpiece-set-clip-his-wings",
-      "title": "How China hawk Mike Waltz’s new role as Trump mouthpiece is set to clip his wings",
-      "word_count": 1373,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
+      "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
+      "word_count": 1443,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china",
-      "title": "Japan eyes 18-fold increase in arms exports, further straining ties with China",
-      "word_count": 1255,
+      "url": "https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead",
+      "title": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
+      "word_count": 1094,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
-      "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
-      "word_count": 1112,
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379935/mind-gap-hong-kongs-construction-industry-riddled-faults-2026",
+      "title": "Mind the gap: Hong Kong’s construction industry riddled with faults in 2026",
+      "word_count": 1032,
       "quality": "fulltext",
       "is_premium": false
     },
     {
-      "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
-      "title": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
-      "word_count": 1301,
+      "url": "https://www.scmp.com/week-asia/politics/article/3379945/can-myanmar-persuade-rebel-armies-join-peace-talks-chinas-backing",
+      "title": "Can Myanmar persuade rebel armies to join peace talks with China’s backing?",
+      "word_count": 1066,
       "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/passions/article/3377150/beyond-brand-jimmy-choo-his-career-craftsmanship-and-passing-his-skills",
-      "title": "Beyond the brand: Jimmy Choo on his career, craftsmanship and passing on his skills",
-      "word_count": 1733,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/magazines/post-magazine/arts-music/article/3175202/hong-kong-maritime-museums-dutch-director-how",
-      "title": "Hong Kong Maritime Museum’s Dutch director on how a boy who grew up far from the sea came to devote his life to the history of seafaring",
-      "word_count": 1645,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/wellness/article/3376847/healthspan-vs-lifespan-new-science-healthy-ageing",
-      "title": "Healthspan vs lifespan: the new science of healthy ageing",
-      "word_count": 1492,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/postmag/culture/article/3315907/girls-guns-hong-kong-cinema-staple-bygone-era",
-      "title": "Girls with Guns: a Hong Kong cinema staple of a bygone era",
-      "word_count": 2601,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal",
-      "title": "Wallem, Global Ports joint venture wins 10-year Kai Tak Cruise Terminal contract",
-      "word_count": 1011,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379383/can-hong-kongs-drone-shows-scale-new-heights-end-symphony-lights",
-      "title": "Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’?",
-      "word_count": 1027,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
-      "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
-      "word_count": 1662,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3379200/how-dohas-chinese-dining-evolved-neighbourhood-staples-michelin-backed-fine-dining",
-      "title": "How Doha’s Chinese dining evolved from neighbourhood staples to Michelin-backed fine dining",
-      "word_count": 1547,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3379072/how-top-hotels-hong-kong-macau-and-vietnam-prepare-christmas",
-      "title": "How top hotels in Hong Kong, Macau and Vietnam prepare for Christmas",
-      "word_count": 1536,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/lifestyle/100-top-tables/article/3364253/word-streat-6-hong-kong-chefs-share-pre-service-rituals-fuel-their-kitchens",
-      "title": "Word on the StrEAT: 6 Hong Kong chefs share pre-service rituals that fuel their kitchens",
-      "word_count": 1231,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3370823/susan-thornton-us-china-ties-post-midterms-and-averting-new-balloon-crisis",
-      "title": "Susan Thornton on US-China ties, post-midterms and averting a new balloon crisis",
-      "word_count": 4541,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3360243/wu-shicun-why-beijing-will-not-rule-out-scarborough-shoal-construction",
-      "title": "Wu Shicun on why Beijing will not rule out Scarborough Shoal construction",
-      "word_count": 5027,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3339480/zheng-yongnian-trump-venezuela-and-why-china-doesnt-want-separate-kitchen",
-      "title": "Zheng Yongnian on Trump, Venezuela and why China doesn’t want ‘a separate kitchen’",
-      "word_count": 4464,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/economy/global-economy/article/3329426/liu-qian-chinese-innovation-us-rivalry-and-women-holding-half-sky",
-      "title": "Liu Qian on Chinese innovation, the US rivalry and women holding up half the sky",
-      "word_count": 3764,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/politics/article/3327746/fuchsia-dunlop-tells-how-she-fell-chinas-cuisine-and-names-her-perfect-dish",
-      "title": "Fuchsia Dunlop tells how she fell for China’s cuisine and names her perfect dish",
-      "word_count": 3752,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3321056/80-years-wwii-chinas-interests-lie-peaceful-asia-pacific-rana-mitter",
-      "title": "80 years on from WWII, China’s interests lie in peaceful Asia-Pacific: Rana Mitter",
-      "word_count": 4368,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379646/hong-kong-police-hunt-man-after-worker-buried-alive-unauthorised-slope-work",
-      "title": "17 arrested after worker buried alive in unauthorised Kowloon Peak works",
-      "word_count": 1206,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379626/national-security-cases-abby-choi-murder-hong-kongs-biggest-trials-2026",
-      "title": "National security cases, Abby Choi murder: Hong Kong’s biggest trials of 2026",
-      "word_count": 1207,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/people/article/3379858/why-are-south-korean-students-protesting-against-another-president",
-      "title": "Why are South Korean students protesting against another president?",
-      "word_count": 1224,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379849/17-million-votes-zero-seats-indonesias-clash-over-5-seat-threshold",
-      "title": "17 million votes, 0 seats: Indonesia’s clash over a 5% seat threshold",
-      "word_count": 1262,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379835/why-japans-drone-build-faces-shelf-life-risk-and-warship-dilemma",
-      "title": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
-      "word_count": 1101,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379808/why-malaysias-real-market-risk-isnt-politics-its-price-survival",
-      "title": "Why Malaysia’s real market risk isn’t politics – it’s the price of survival",
-      "word_count": 1194,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end",
-      "title": "Southeast Asia’s haze isn’t inevitable. So why won’t it end?",
-      "word_count": 2045,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/people/article/3377765/bound-southeast-asians-fighting-and-dying-russia",
-      "title": "Bound: the Southeast Asians fighting and dying for Russia",
-      "word_count": 2604,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3376885/dirty-business-how-thailand-became-e-waste-dumping-ground",
-      "title": "Dirty business: how Thailand became an e-waste dumping ground",
-      "word_count": 2204,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3376067/myanmars-asean-exit-talk-pariah-pushes-back",
-      "title": "Myanmar’s Asean exit talk: a pariah pushes back",
-      "word_count": 1978,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379537/built-locally-powered-abroad-catch-indias-submarine-ambition",
-      "title": "Built locally, powered abroad? The catch in India’s submarine ambition",
-      "word_count": 1131,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/week-asia/politics/article/3379020/better-nothing-indias-high-stakes-bet-imperfect-tejas-mk1a-jets",
-      "title": "Better than nothing? India’s high-stakes bet on imperfect Tejas Mk1A jets",
-      "word_count": 1223,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/economy/china-economy/article/3379824/chinas-fiscal-overhaul-xi-trump-summits-years-biggest-economic-stories",
-      "title": "Taxes, trade and Trump: everything you need to know about China’s economy in 2026",
-      "word_count": 1224,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/economy/global-economy/article/3379563/how-did-germany-end-importing-more-machinery-china-it-exports",
-      "title": "How did Germany end up importing more machinery from China than it exports?",
-      "word_count": 1658,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
-      "title": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
-      "word_count": 1030,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
-      "title": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
-      "word_count": 1700,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
-      "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
-      "word_count": 1345,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
-      "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
-      "word_count": 1398,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/tech/big-tech/article/3375363/chinas-memory-chipmakers-are-catching-industry-leaders-what-happens-when-they-do",
-      "title": "China’s memory chipmakers are catching up to industry leaders. What happens when they do?",
-      "word_count": 1046,
-      "quality": "fulltext",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/tech/tech-trends/article/3374765/shenzhen-once-fishing-village-now-chinas-robot-valley-takes-apec-stage",
-      "title": "Shenzhen – once a fishing village, now China’s ‘Robot Valley’ – takes the Apec stage",
-      "word_count": 2002,
-      "quality": "fulltext_deep",
-      "is_premium": false
-    },
-    {
-      "url": "https://www.scmp.com/tech/tech-trends/article/3373746/chinas-tech-funding-divide-faces-test-fears-ai-bubble-rattle-markets",
-      "title": "China’s tech funding divide faces test as fears of an AI bubble rattle markets",
-      "word_count": 1845,
-      "quality": "fulltext_deep",
       "is_premium": false
     }
   ]
