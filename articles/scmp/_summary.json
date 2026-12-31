@@ -1,14 +1,6 @@
 {
-  "ts": "2026-12-31 20:27:45",
+  "ts": "2026-12-31 21:46:19",
   "v": "scmp_v4",
-  "new_count": 1,
-  "articles": [
-    {
-      "url": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
-      "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
-      "word_count": 1136,
-      "quality": "fulltext",
-      "is_premium": false
-    }
-  ]
+  "new_count": 0,
+  "articles": []
 }
