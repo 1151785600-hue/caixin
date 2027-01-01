@@ -1,12 +1,12 @@
 {
-  "ts": "2027-01-01 20:44:40",
+  "ts": "2027-01-01 22:02:25",
   "v": "scmp_v4",
   "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out",
-      "title": "The US attack on Cuba: what, where and why it was carried out",
-      "word_count": 1183,
+      "url": "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent",
+      "title": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
+      "word_count": 1407,
       "quality": "fulltext",
       "is_premium": false
     }
