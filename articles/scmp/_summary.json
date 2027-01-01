@@ -1,12 +1,12 @@
 {
-  "ts": "2027-01-01 11:59:54",
+  "ts": "2027-01-01 15:39:09",
   "v": "scmp_v4",
   "new_count": 1,
   "articles": [
     {
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380028/hong-kongs-security-remains-priority-30th-year-return-chinese-rule-paul-chan",
-      "title": "Hong Kong’s New Year’s Day buzzes with drones, lion dances, babies and PLA open day",
-      "word_count": 1062,
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380036/why-donald-trumps-white-house-revolving-door-expected-keep-spinning",
+      "title": "Why Donald Trump’s White House revolving door is expected to keep on spinning",
+      "word_count": 1377,
       "quality": "fulltext",
       "is_premium": false
     }
