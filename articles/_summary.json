@@ -1,6 +1,12 @@
 {
-  "ts": "2026-12-31 21:06:41",
+  "ts": "2027-01-01 05:10:09",
   "v": "8.4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.caixinglobal.com/2027-01-01/year-in-review-hong-kongs-financial-gains-face-a-test-of-market-trust-102521264.html",
+      "title": "Year in Review: Hong Kong’s Financial Gains Face a Test of Market Trust",
+      "word_count": 627
+    }
+  ]
 }
