@@ -1,6 +1,14 @@
 {
-  "ts": "2027-01-01 17:47:25",
+  "ts": "2027-01-01 20:44:40",
   "v": "scmp_v4",
-  "new_count": 0,
-  "articles": []
+  "new_count": 1,
+  "articles": [
+    {
+      "url": "https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out",
+      "title": "The US attack on Cuba: what, where and why it was carried out",
+      "word_count": 1183,
+      "quality": "fulltext",
+      "is_premium": false
+    }
+  ]
 }
